@@ -1,0 +1,11 @@
+{
+ "thresholds": {
+  "blur_lapnorm": 0.0023019756021360137,
+  "dark_paper": 155.5,
+  "low_contrast_rel": 0.19437862032648762,
+  "noise_rel": 0.07610102044611244,
+  "uneven_ratio": 0.06423334978242641,
+  "skew_deg": 2.0
+ },
+ "note": "dikalibrasi pada sintetis digital split train; BELUM divalidasi pada foto resep nyata"
+}

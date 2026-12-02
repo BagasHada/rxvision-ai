@@ -1,0 +1,9 @@
+condition,adaptive,no_preproc,delta
+blur,0.844,0.862,-0.018
+combined,0.789,0.0,0.789
+low_contrast,0.844,0.844,0.0
+low_illumination,0.89,0.881,0.009
+noise,0.89,0.22,0.67
+normal,0.853,0.835,0.018
+skew,0.826,0.413,0.413
+uneven_lighting,0.872,0.817,0.055

@@ -1,0 +1,8 @@
+field,n_error,tidak_ditemukan,tidak_pasti,salah_baca_tapi_detected,conf_rata2_salah_detected
+doctor_name,39,16,0,23,0.85
+patient_age,5,5,0,0,
+patient_gender,30,22,8,0,
+patient_name,42,12,0,30,0.79
+prescription_date,6,3,3,0,
+signature,2,1,1,0,
+sip,6,1,5,0,

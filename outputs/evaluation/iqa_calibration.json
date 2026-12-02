@@ -1,0 +1,82 @@
+{
+ "blur": {
+  "feature": "blur_lapnorm",
+  "threshold": 0.0023019756021360137,
+  "train_prf": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "heldout_prf": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "low_illumination": {
+  "feature": "paper_brightness",
+  "threshold": 155.5,
+  "train_prf": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "heldout_prf": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "low_contrast": {
+  "feature": "contrast_rel",
+  "threshold": 0.19437862032648762,
+  "train_prf": [
+   0.3951612903225806,
+   0.765625,
+   0.5212765957446809
+  ],
+  "heldout_prf": [
+   0.3709677419354839,
+   0.71875,
+   0.48936170212765956
+  ]
+ },
+ "noise": {
+  "feature": "noise_rel",
+  "threshold": 0.07610102044611244,
+  "train_prf": [
+   0.8549618320610687,
+   0.875,
+   0.8648648648648648
+  ],
+  "heldout_prf": [
+   0.7397260273972602,
+   0.84375,
+   0.7883211678832116
+  ]
+ },
+ "uneven_lighting": {
+  "feature": "uneven_ratio",
+  "threshold": 0.06423334978242641,
+  "train_prf": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "heldout_prf": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "skew": {
+  "feature": "skew_deg",
+  "threshold": 2.0,
+  "heldout_prf": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "mean_abs_angle_on_unskewed": 0.2591145833333333
+ }
+}

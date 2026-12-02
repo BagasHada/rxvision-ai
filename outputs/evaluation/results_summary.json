@@ -1,0 +1,34 @@
+{
+ "synthetic_digital": {
+  "tesseract_adaptive": {
+   "n_images": 128,
+   "micro_field_exact_match": 0.855,
+   "pass_count": 50,
+   "false_pass_count": 22,
+   "gate_rejected": 6,
+   "doc_all_fields_correct": 0.312
+  },
+  "tesseract_nopreproc": {
+   "n_images": 128,
+   "micro_field_exact_match": 0.619,
+   "pass_count": 36,
+   "false_pass_count": 16,
+   "gate_rejected": 6,
+   "doc_all_fields_correct": 0.211
+  },
+  "oracle_adaptive": {
+   "n_images": 128,
+   "micro_field_exact_match": 0.997,
+   "pass_count": 96,
+   "false_pass_count": 0,
+   "gate_rejected": 6,
+   "doc_all_fields_correct": 0.977
+  }
+ },
+ "public_dataset": {
+  "status": "TIDAK DIJALANKAN: dataset tidak dapat diunduh dari sandbox (domain diblokir). Lihat scripts/colab_pilot.py / notebook."
+ },
+ "handwritten_human_indonesia": {
+  "status": "TIDAK TERSEDIA: belum ada data tulisan tangan manusia terkumpul."
+ }
+}

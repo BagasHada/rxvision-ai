@@ -1,0 +1,8 @@
+field,n_present,exact_match_present,precision,recall,f1,CER,WER
+doctor_name,128,1.0,1.0,1.0,1.0,0.0,0.0
+sip,120,1.0,1.0,1.0,1.0,0.0,0.0
+signature,120,0.983,1.0,0.983,0.992,,
+patient_name,128,1.0,1.0,1.0,1.0,0.0,0.0
+patient_age,128,1.0,1.0,1.0,1.0,0.0,0.0
+prescription_date,120,0.992,1.0,0.992,0.996,0.008,0.008
+patient_gender,128,1.0,1.0,1.0,1.0,0.0,0.0

@@ -1,0 +1,17 @@
+blur              thr=0.0023 heldout P/R/F1 = (1.0, 1.0, 1.0)
+low_illumination  thr=155.5000 heldout P/R/F1 = (1.0, 1.0, 1.0)
+low_contrast      thr=0.1944 heldout P/R/F1 = (0.371, 0.719, 0.489)
+noise             thr=0.0761 heldout P/R/F1 = (0.74, 0.844, 0.788)
+uneven_lighting   thr=0.0642 heldout P/R/F1 = (1.0, 1.0, 1.0)
+skew              thr=2.0000 heldout P/R/F1 = (1.0, 1.0, 1.0)
+rerata |sudut| pada citra tanpa skew: 0.26
+                  blur_lapnorm  paper_brightness  contrast_rel  noise_rel  uneven_ratio  skew_deg
+condition                                                                                        
+blur                     0.001           244.021         0.308      0.001         0.000    -0.099
+combined                 0.711           102.010         0.649      0.186         0.003    -0.875
+low_contrast             0.914           209.479         0.138      0.025         0.001    -0.495
+low_illumination         0.783            89.948         0.410      0.030         0.002    -0.398
+noise                    0.598           252.010         0.375      0.136         0.000    -0.146
+normal                   1.713           246.021         0.326      0.036         0.000    -0.146
+skew                     0.893           246.021         0.333      0.024         0.001    -0.177
+uneven_lighting          0.012           206.333         0.789      0.005         0.256    -0.271

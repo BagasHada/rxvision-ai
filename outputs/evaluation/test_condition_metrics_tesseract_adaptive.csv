@@ -1,0 +1,9 @@
+condition,field_correct,exact_present,n,gate_rejected,pass_rate,doc_all_correct,loc_hit,loc_tot,loc_coverage
+blur,0.848,0.844,16,6,0.1875,0.25,94,94,1.0
+combined,0.795,0.789,16,0,0.4375,0.125,93,94,0.989
+low_contrast,0.848,0.844,16,0,0.375,0.3125,94,94,1.0
+low_illumination,0.893,0.89,16,0,0.5,0.4375,94,94,1.0
+noise,0.893,0.89,16,0,0.5,0.4375,94,94,1.0
+normal,0.857,0.853,16,0,0.375,0.25,94,94,1.0
+skew,0.83,0.826,16,0,0.25,0.25,93,94,0.989
+uneven_lighting,0.875,0.872,16,0,0.5,0.4375,94,94,1.0

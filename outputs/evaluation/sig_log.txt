@@ -1,0 +1,2 @@
+signature val+test: TP 235 FP 0 FN 13 TN 8 uncertain 21 | P 1.0 R 0.948
+{('noise', 'FN'): 7, ('normal', 'FN'): 1, ('skew', 'FN'): 1, ('low_illumination', 'FN'): 1, ('low_contrast', 'FN'): 1, ('uneven_lighting', 'FN'): 1, ('combined', 'FN'): 1}

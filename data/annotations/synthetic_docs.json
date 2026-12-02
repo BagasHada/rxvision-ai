@@ -1,0 +1,12944 @@
+[
+ {
+  "document_id": "SYN_001",
+  "writer_id": "SYN01",
+  "source": "synthetic_digital",
+  "paper_brightness": 239,
+  "fields": {
+   "sip": {
+    "text": "891/4931/DPMPTSP/2026",
+    "bbox": [
+     136,
+     177,
+     553,
+     217
+    ],
+    "raw": "891/4931/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     61,
+     177,
+     553,
+     217
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-10-26",
+    "bbox": [
+     66,
+     1304,
+     313,
+     1344
+    ],
+    "raw": "Tgl. 26-10-2026",
+    "label": "",
+    "line_bbox": [
+     60,
+     1304,
+     313,
+     1344
+    ]
+   },
+   "patient_name": {
+    "text": "Yuda Wijaya",
+    "bbox": [
+     114,
+     521,
+     309,
+     567
+    ],
+    "raw": "Yuda Wijaya",
+    "label": "Pt. ",
+    "line_bbox": [
+     60,
+     521,
+     309,
+     567
+    ]
+   },
+   "patient_age": {
+    "text": "30",
+    "bbox": [
+     146,
+     654,
+     187,
+     687
+    ],
+    "raw": "30",
+    "label": "Usia: ",
+    "line_bbox": [
+     60,
+     654,
+     187,
+     687
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     122,
+     725,
+     287,
+     761
+    ],
+    "raw": "Perempuan",
+    "label": "JK: ",
+    "line_bbox": [
+     61,
+     718,
+     287,
+     761
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     554,
+     1187,
+     786,
+     1304
+    ],
+    "raw": "",
+    "line_bbox": [
+     554,
+     1187,
+     786,
+     1304
+    ]
+   },
+   "doctor_name": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": false,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "doctor_name",
+  "image_path": "data/synthetic/clean/SYN_001.png"
+ },
+ {
+  "document_id": "SYN_002",
+  "writer_id": "SYN02",
+  "source": "synthetic_digital",
+  "paper_brightness": 239,
+  "fields": {
+   "doctor_name": {
+    "text": "Eka Kusuma",
+    "bbox": [
+     222,
+     127,
+     555,
+     163
+    ],
+    "raw": "dr. Eka Kusuma",
+    "label": "Dokter: ",
+    "line_bbox": [
+     57,
+     126,
+     555,
+     163
+    ]
+   },
+   "sip": {
+    "text": "804/7804/DPMPTSP/2025",
+    "bbox": [
+     154,
+     194,
+     695,
+     238
+    ],
+    "raw": "804/7804/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     60,
+     194,
+     695,
+     238
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-10-14",
+    "bbox": [
+     601,
+     274,
+     835,
+     313
+    ],
+    "raw": "14/10/2025",
+    "label": "",
+    "line_bbox": [
+     600,
+     274,
+     835,
+     313
+    ]
+   },
+   "patient_name": {
+    "text": "Lestari Rahman",
+    "bbox": [
+     203,
+     431,
+     534,
+     477
+    ],
+    "raw": "Lestari Rahman",
+    "label": "Nama: ",
+    "line_bbox": [
+     57,
+     431,
+     534,
+     477
+    ]
+   },
+   "patient_age": {
+    "text": "40",
+    "bbox": [
+     188,
+     505,
+     372,
+     546
+    ],
+    "raw": "40 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     62,
+     505,
+     372,
+     546
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     358,
+     574,
+     541,
+     617
+    ],
+    "raw": "Laki-laki",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     51,
+     574,
+     541,
+     625
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     89,
+     1193,
+     315,
+     1301
+    ],
+    "raw": "",
+    "line_bbox": [
+     89,
+     1193,
+     315,
+     1301
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_002.png"
+ },
+ {
+  "document_id": "SYN_003",
+  "writer_id": "SYN03",
+  "source": "synthetic_digital",
+  "paper_brightness": 246,
+  "fields": {
+   "doctor_name": {
+    "text": "Indra Saputra",
+    "bbox": [
+     329,
+     121,
+     599,
+     159
+    ],
+    "raw": "dr. Indra Saputra",
+    "label": "",
+    "line_bbox": [
+     329,
+     121,
+     599,
+     159
+    ]
+   },
+   "sip": {
+    "text": "662/2244/DPMPTSP/2026",
+    "bbox": [
+     409,
+     183,
+     811,
+     220
+    ],
+    "raw": "662/2244/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     328,
+     183,
+     811,
+     220
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-02-17",
+    "bbox": [
+     600,
+     262,
+     783,
+     299
+    ],
+    "raw": "17/02/2026",
+    "label": "",
+    "line_bbox": [
+     600,
+     262,
+     783,
+     299
+    ]
+   },
+   "patient_name": {
+    "text": "Tono Pratama",
+    "bbox": [
+     182,
+     429,
+     403,
+     462
+    ],
+    "raw": "Tono Pratama",
+    "label": "Pasien: ",
+    "line_bbox": [
+     59,
+     429,
+     403,
+     462
+    ]
+   },
+   "patient_age": {
+    "text": "47",
+    "bbox": [
+     158,
+     490,
+     301,
+     527
+    ],
+    "raw": "47 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     60,
+     490,
+     301,
+     527
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     286,
+     558,
+     347,
+     587
+    ],
+    "raw": "Pria",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     52,
+     549,
+     347,
+     588
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     571,
+     1150,
+     761,
+     1275
+    ],
+    "raw": "",
+    "line_bbox": [
+     571,
+     1150,
+     761,
+     1275
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_003.png"
+ },
+ {
+  "document_id": "SYN_004",
+  "writer_id": "SYN04",
+  "source": "synthetic_digital",
+  "paper_brightness": 241,
+  "fields": {
+   "doctor_name": {
+    "text": "Budi Firmansyah",
+    "bbox": [
+     166,
+     88,
+     433,
+     119
+    ],
+    "raw": "dr. Budi Firmansyah",
+    "label": "Dokter: ",
+    "line_bbox": [
+     56,
+     88,
+     433,
+     119
+    ]
+   },
+   "sip": {
+    "text": "736/3079/DPMPTSP/2025",
+    "bbox": [
+     132,
+     145,
+     477,
+     174
+    ],
+    "raw": "736/3079/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     59,
+     145,
+     477,
+     174
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-11-04",
+    "bbox": [
+     59,
+     1303,
+     403,
+     1333
+    ],
+    "raw": "Jakarta, 4 November 2025",
+    "label": "",
+    "line_bbox": [
+     59,
+     1303,
+     403,
+     1333
+    ]
+   },
+   "patient_age": {
+    "text": "71",
+    "bbox": [
+     144,
+     489,
+     255,
+     514
+    ],
+    "raw": "71 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     60,
+     489,
+     255,
+     514
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     122,
+     546,
+     215,
+     573
+    ],
+    "raw": "Wanita",
+    "label": "Sex: ",
+    "line_bbox": [
+     58,
+     546,
+     215,
+     573
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     551,
+     1225,
+     762,
+     1332
+    ],
+    "raw": "",
+    "line_bbox": [
+     551,
+     1225,
+     762,
+     1332
+    ]
+   },
+   "patient_name": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": false,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "patient_name",
+  "image_path": "data/synthetic/clean/SYN_004.png"
+ },
+ {
+  "document_id": "SYN_005",
+  "writer_id": "SYN05",
+  "source": "synthetic_digital",
+  "paper_brightness": 238,
+  "fields": {
+   "doctor_name": {
+    "text": "Putri Hakim",
+    "bbox": [
+     424,
+     134,
+     684,
+     169
+    ],
+    "raw": "dr. Putri Hakim, Sp.PD",
+    "label": "Dokter: ",
+    "line_bbox": [
+     327,
+     132,
+     684,
+     170
+    ]
+   },
+   "sip": {
+    "text": "675/6403/DPMPTSP/2026",
+    "bbox": [
+     396,
+     189,
+     702,
+     229
+    ],
+    "raw": "675/6403/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     329,
+     189,
+     702,
+     229
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-07-02",
+    "bbox": [
+     618,
+     354,
+     844,
+     392
+    ],
+    "raw": "Jakarta, 2 Juli 2026",
+    "label": "",
+    "line_bbox": [
+     618,
+     354,
+     844,
+     392
+    ]
+   },
+   "patient_age": {
+    "text": "71",
+    "bbox": [
+     136,
+     540,
+     236,
+     573
+    ],
+    "raw": "71 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     61,
+     540,
+     236,
+     573
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     124,
+     600,
+     203,
+     634
+    ],
+    "raw": "Wanita",
+    "label": "Sex: ",
+    "line_bbox": [
+     59,
+     600,
+     203,
+     634
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     564,
+     1112,
+     814,
+     1232
+    ],
+    "raw": "",
+    "line_bbox": [
+     564,
+     1112,
+     814,
+     1232
+    ]
+   },
+   "patient_name": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": false,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "patient_name",
+  "image_path": "data/synthetic/clean/SYN_005.png"
+ },
+ {
+  "document_id": "SYN_006",
+  "writer_id": "SYN06",
+  "source": "synthetic_digital",
+  "paper_brightness": 246,
+  "fields": {
+   "doctor_name": {
+    "text": "Joko Rahman",
+    "bbox": [
+     201,
+     122,
+     489,
+     176
+    ],
+    "raw": "dr. Joko Rahman",
+    "label": "Dokter: ",
+    "line_bbox": [
+     61,
+     122,
+     489,
+     176
+    ]
+   },
+   "sip": {
+    "text": "666/8957/DPMPTSP/2025",
+    "bbox": [
+     141,
+     195,
+     617,
+     247
+    ],
+    "raw": "666/8957/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     59,
+     195,
+     617,
+     247
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-05-26",
+    "bbox": [
+     621,
+     365,
+     886,
+     411
+    ],
+    "raw": "Tgl. 26-5-2025",
+    "label": "",
+    "line_bbox": [
+     620,
+     365,
+     886,
+     411
+    ]
+   },
+   "patient_name": {
+    "text": "Wulan Hakim",
+    "bbox": [
+     235,
+     540,
+     461,
+     591
+    ],
+    "raw": "Wulan Hakim",
+    "label": "Nama: ",
+    "line_bbox": [
+     120,
+     540,
+     461,
+     593
+    ]
+   },
+   "patient_age": {
+    "text": "33",
+    "bbox": [
+     214,
+     630,
+     257,
+     663
+    ],
+    "raw": "33",
+    "label": "Usia: ",
+    "line_bbox": [
+     121,
+     620,
+     257,
+     667
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     206,
+     699,
+     349,
+     736
+    ],
+    "raw": "Laki-laki",
+    "label": "Sex: ",
+    "line_bbox": [
+     122,
+     699,
+     349,
+     737
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     555,
+     1098,
+     866,
+     1198
+    ],
+    "raw": "",
+    "line_bbox": [
+     555,
+     1098,
+     866,
+     1198
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_006.png"
+ },
+ {
+  "document_id": "SYN_007",
+  "writer_id": "SYN07",
+  "source": "synthetic_digital",
+  "paper_brightness": 246,
+  "fields": {
+   "doctor_name": {
+    "text": "Kirana Permata",
+    "bbox": [
+     559,
+     77,
+     860,
+     110
+    ],
+    "raw": "dr. Kirana Permata",
+    "label": "",
+    "line_bbox": [
+     559,
+     77,
+     860,
+     110
+    ]
+   },
+   "sip": {
+    "text": "636/1435/DPMPTSP/2026",
+    "bbox": [
+     538,
+     136,
+     949,
+     172
+    ],
+    "raw": "636/1435/DPMPTSP/2026",
+    "label": "SIP: ",
+    "line_bbox": [
+     465,
+     136,
+     949,
+     172
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-12-02",
+    "bbox": [
+     619,
+     361,
+     848,
+     396
+    ],
+    "raw": "Tgl. 2-12-2026",
+    "label": "",
+    "line_bbox": [
+     619,
+     361,
+     848,
+     396
+    ]
+   },
+   "patient_name": {
+    "text": "Kirana Firmansyah",
+    "bbox": [
+     230,
+     439,
+     529,
+     476
+    ],
+    "raw": "Kirana Firmansyah",
+    "label": "Nama: ",
+    "line_bbox": [
+     117,
+     439,
+     529,
+     476
+    ]
+   },
+   "patient_age": {
+    "text": "32",
+    "bbox": [
+     208,
+     504,
+     246,
+     530
+    ],
+    "raw": "32",
+    "label": "Usia: ",
+    "line_bbox": [
+     121,
+     501,
+     246,
+     534
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     192,
+     564,
+     373,
+     598
+    ],
+    "raw": "Perempuan",
+    "label": "Sex: ",
+    "line_bbox": [
+     119,
+     564,
+     373,
+     598
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     548,
+     1188,
+     841,
+     1290
+    ],
+    "raw": "",
+    "line_bbox": [
+     548,
+     1188,
+     841,
+     1290
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_007.png"
+ },
+ {
+  "document_id": "SYN_008",
+  "writer_id": "SYN08",
+  "source": "synthetic_digital",
+  "paper_brightness": 246,
+  "fields": {
+   "doctor_name": {
+    "text": "Indra Pratama",
+    "bbox": [
+     559,
+     87,
+     847,
+     121
+    ],
+    "raw": "dr. Indra Pratama",
+    "label": "",
+    "line_bbox": [
+     559,
+     87,
+     847,
+     121
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-03-15",
+    "bbox": [
+     55,
+     1297,
+     438,
+     1346
+    ],
+    "raw": "Jakarta, 15 Maret 2025",
+    "label": "",
+    "line_bbox": [
+     55,
+     1297,
+     438,
+     1346
+    ]
+   },
+   "patient_name": {
+    "text": "Dewi Firmansyah",
+    "bbox": [
+     109,
+     500,
+     392,
+     542
+    ],
+    "raw": "Dewi Firmansyah",
+    "label": "Pt. ",
+    "line_bbox": [
+     60,
+     500,
+     392,
+     542
+    ]
+   },
+   "patient_age": {
+    "text": "43",
+    "bbox": [
+     147,
+     569,
+     189,
+     600
+    ],
+    "raw": "43",
+    "label": "Usia: ",
+    "line_bbox": [
+     60,
+     569,
+     189,
+     600
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     297,
+     629,
+     486,
+     665
+    ],
+    "raw": "Perempuan",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     52,
+     628,
+     486,
+     667
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     560,
+     1142,
+     813,
+     1231
+    ],
+    "raw": "",
+    "line_bbox": [
+     560,
+     1142,
+     813,
+     1231
+    ]
+   },
+   "sip": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": false,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "sip",
+  "image_path": "data/synthetic/clean/SYN_008.png"
+ },
+ {
+  "document_id": "SYN_009",
+  "writer_id": "SYN09",
+  "source": "synthetic_digital",
+  "paper_brightness": 238,
+  "fields": {
+   "doctor_name": {
+    "text": "Kirana Nugroho",
+    "bbox": [
+     461,
+     117,
+     909,
+     158
+    ],
+    "raw": "dr. Kirana Nugroho, Sp.KK",
+    "label": "Dokter: ",
+    "line_bbox": [
+     328,
+     117,
+     909,
+     158
+    ]
+   },
+   "sip": {
+    "text": "728/1197/DPMPTSP/2026",
+    "bbox": [
+     405,
+     186,
+     840,
+     227
+    ],
+    "raw": "728/1197/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     328,
+     186,
+     840,
+     227
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-02-26",
+    "bbox": [
+     600,
+     278,
+     841,
+     315
+    ],
+    "raw": "Tgl. 26-2-2026",
+    "label": "",
+    "line_bbox": [
+     600,
+     278,
+     841,
+     315
+    ]
+   },
+   "patient_name": {
+    "text": "Joko Wijaya",
+    "bbox": [
+     175,
+     408,
+     373,
+     445
+    ],
+    "raw": "Joko Wijaya",
+    "label": "Nama: ",
+    "line_bbox": [
+     59,
+     405,
+     373,
+     445
+    ]
+   },
+   "patient_age": {
+    "text": "25",
+    "bbox": [
+     162,
+     481,
+     305,
+     512
+    ],
+    "raw": "25 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     61,
+     481,
+     305,
+     513
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     295,
+     553,
+     317,
+     580
+    ],
+    "raw": "L",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     58,
+     551,
+     317,
+     591
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     555,
+     1101,
+     798,
+     1208
+    ],
+    "raw": "",
+    "line_bbox": [
+     555,
+     1101,
+     798,
+     1208
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_009.png"
+ },
+ {
+  "document_id": "SYN_010",
+  "writer_id": "SYN10",
+  "source": "synthetic_digital",
+  "paper_brightness": 239,
+  "fields": {
+   "doctor_name": {
+    "text": "Rangga Lestari",
+    "bbox": [
+     558,
+     69,
+     862,
+     109
+    ],
+    "raw": "dr. Rangga Lestari, Sp.PD",
+    "label": "",
+    "line_bbox": [
+     558,
+     69,
+     862,
+     109
+    ]
+   },
+   "sip": {
+    "text": "904/7440/DPMPTSP/2026",
+    "bbox": [
+     615,
+     128,
+     922,
+     165
+    ],
+    "raw": "904/7440/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     559,
+     128,
+     922,
+     167
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-12-07",
+    "bbox": [
+     598,
+     194,
+     907,
+     232
+    ],
+    "raw": "Jakarta, 7 Desember 2026",
+    "label": "",
+    "line_bbox": [
+     598,
+     194,
+     907,
+     232
+    ]
+   },
+   "patient_name": {
+    "text": "Yuda Santoso",
+    "bbox": [
+     159,
+     497,
+     322,
+     530
+    ],
+    "raw": "Yuda Santoso",
+    "label": "Pt. ",
+    "line_bbox": [
+     119,
+     497,
+     322,
+     530
+    ]
+   },
+   "patient_age": {
+    "text": "51",
+    "bbox": [
+     187,
+     558,
+     216,
+     582
+    ],
+    "raw": "51",
+    "label": "Usia: ",
+    "line_bbox": [
+     121,
+     558,
+     216,
+     587
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     183,
+     615,
+     229,
+     649
+    ],
+    "raw": "Pria",
+    "label": "Sex: ",
+    "line_bbox": [
+     119,
+     615,
+     229,
+     649
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     73,
+     1099,
+     334,
+     1211
+    ],
+    "raw": "",
+    "line_bbox": [
+     73,
+     1099,
+     334,
+     1211
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_010.png"
+ },
+ {
+  "document_id": "SYN_011",
+  "writer_id": "SYN11",
+  "source": "synthetic_digital",
+  "paper_brightness": 239,
+  "fields": {
+   "doctor_name": {
+    "text": "Adi Utami",
+    "bbox": [
+     561,
+     147,
+     945,
+     198
+    ],
+    "raw": "dr. Adi Utami, Sp.OG",
+    "label": "",
+    "line_bbox": [
+     560,
+     147,
+     945,
+     198
+    ]
+   },
+   "sip": {
+    "text": "543/8452/DPMPTSP/2026",
+    "bbox": [
+     441,
+     220,
+     942,
+     260
+    ],
+    "raw": "543/8452/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     354,
+     220,
+     942,
+     260
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-02-21",
+    "bbox": [
+     461,
+     366,
+     946,
+     410
+    ],
+    "raw": "Jakarta, 21 Februari 2026",
+    "label": "",
+    "line_bbox": [
+     461,
+     366,
+     946,
+     410
+    ]
+   },
+   "patient_name": {
+    "text": "Kirana Pratama",
+    "bbox": [
+     118,
+     430,
+     393,
+     469
+    ],
+    "raw": "Kirana Pratama",
+    "label": "Pt. ",
+    "line_bbox": [
+     58,
+     430,
+     393,
+     469
+    ]
+   },
+   "patient_age": {
+    "text": "17",
+    "bbox": [
+     158,
+     503,
+     197,
+     537
+    ],
+    "raw": "17",
+    "label": "Usia: ",
+    "line_bbox": [
+     61,
+     503,
+     197,
+     540
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     129,
+     580,
+     147,
+     611
+    ],
+    "raw": "P",
+    "label": "JK: ",
+    "line_bbox": [
+     60,
+     580,
+     147,
+     611
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     560,
+     1128,
+     756,
+     1231
+    ],
+    "raw": "",
+    "line_bbox": [
+     560,
+     1128,
+     756,
+     1231
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_011.png"
+ },
+ {
+  "document_id": "SYN_012",
+  "writer_id": "SYN12",
+  "source": "synthetic_digital",
+  "paper_brightness": 239,
+  "fields": {
+   "doctor_name": {
+    "text": "Putri Permata",
+    "bbox": [
+     329,
+     92,
+     649,
+     128
+    ],
+    "raw": "dr. Putri Permata",
+    "label": "",
+    "line_bbox": [
+     329,
+     92,
+     649,
+     128
+    ]
+   },
+   "sip": {
+    "text": "540/3431/DPMPTSP/2026",
+    "bbox": [
+     413,
+     162,
+     891,
+     199
+    ],
+    "raw": "540/3431/DPMPTSP/2026",
+    "label": "SIP: ",
+    "line_bbox": [
+     329,
+     162,
+     891,
+     199
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-06-26",
+    "bbox": [
+     552,
+     362,
+     948,
+     405
+    ],
+    "raw": "Jakarta, 26 Juni 2026",
+    "label": "",
+    "line_bbox": [
+     552,
+     362,
+     948,
+     405
+    ]
+   },
+   "patient_name": {
+    "text": "Maya Lestari",
+    "bbox": [
+     174,
+     508,
+     416,
+     549
+    ],
+    "raw": "Maya Lestari",
+    "label": "Pt. ",
+    "line_bbox": [
+     117,
+     506,
+     416,
+     549
+    ]
+   },
+   "patient_age": {
+    "text": "14",
+    "bbox": [
+     239,
+     579,
+     398,
+     613
+    ],
+    "raw": "14 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     122,
+     579,
+     398,
+     614
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     384,
+     647,
+     458,
+     681
+    ],
+    "raw": "Pria",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     112,
+     647,
+     458,
+     689
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     566,
+     1124,
+     824,
+     1201
+    ],
+    "raw": "",
+    "line_bbox": [
+     566,
+     1124,
+     824,
+     1201
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_012.png"
+ },
+ {
+  "document_id": "SYN_013",
+  "writer_id": "SYN01",
+  "source": "synthetic_digital",
+  "paper_brightness": 239,
+  "fields": {
+   "doctor_name": {
+    "text": "Lestari Santoso",
+    "bbox": [
+     459,
+     92,
+     759,
+     133
+    ],
+    "raw": "dr. Lestari Santoso",
+    "label": "Dokter: ",
+    "line_bbox": [
+     332,
+     90,
+     759,
+     133
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-03-12",
+    "bbox": [
+     601,
+     206,
+     834,
+     243
+    ],
+    "raw": "Tgl. 12-3-2025",
+    "label": "",
+    "line_bbox": [
+     600,
+     206,
+     834,
+     243
+    ]
+   },
+   "patient_name": {
+    "text": "Nanda Kusuma",
+    "bbox": [
+     172,
+     483,
+     396,
+     516
+    ],
+    "raw": "Nanda Kusuma",
+    "label": "Pt. ",
+    "line_bbox": [
+     119,
+     481,
+     396,
+     516
+    ]
+   },
+   "patient_age": {
+    "text": "51",
+    "bbox": [
+     215,
+     547,
+     347,
+     582
+    ],
+    "raw": "51 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     121,
+     547,
+     347,
+     582
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     182,
+     618,
+     243,
+     648
+    ],
+    "raw": "Pria",
+    "label": "JK: ",
+    "line_bbox": [
+     121,
+     612,
+     243,
+     648
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     79,
+     1119,
+     356,
+     1238
+    ],
+    "raw": "",
+    "line_bbox": [
+     79,
+     1119,
+     356,
+     1238
+    ]
+   },
+   "sip": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": false,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "sip",
+  "image_path": "data/synthetic/clean/SYN_013.png"
+ },
+ {
+  "document_id": "SYN_014",
+  "writer_id": "SYN02",
+  "source": "synthetic_digital",
+  "paper_brightness": 238,
+  "fields": {
+   "doctor_name": {
+    "text": "Hana Santoso",
+    "bbox": [
+     427,
+     132,
+     949,
+     170
+    ],
+    "raw": "dr. Hana Santoso, Sp.KK",
+    "label": "",
+    "line_bbox": [
+     427,
+     132,
+     949,
+     170
+    ]
+   },
+   "sip": {
+    "text": "874/6962/DPMPTSP/2026",
+    "bbox": [
+     397,
+     199,
+     938,
+     244
+    ],
+    "raw": "874/6962/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     305,
+     199,
+     938,
+     244
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-06-11",
+    "bbox": [
+     496,
+     272,
+     947,
+     320
+    ],
+    "raw": "Jakarta, 11 Juni 2026",
+    "label": "",
+    "line_bbox": [
+     496,
+     272,
+     947,
+     320
+    ]
+   },
+   "patient_name": {
+    "text": "Joko Rahman",
+    "bbox": [
+     255,
+     402,
+     537,
+     439
+    ],
+    "raw": "Joko Rahman",
+    "label": "Nama: ",
+    "line_bbox": [
+     117,
+     402,
+     537,
+     439
+    ]
+   },
+   "patient_age": {
+    "text": "45",
+    "bbox": [
+     248,
+     476,
+     433,
+     517
+    ],
+    "raw": "45 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     121,
+     476,
+     433,
+     517
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     185,
+     557,
+     213,
+     588
+    ],
+    "raw": "P",
+    "label": "JK: ",
+    "line_bbox": [
+     111,
+     541,
+     213,
+     588
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     550,
+     1146,
+     839,
+     1252
+    ],
+    "raw": "",
+    "line_bbox": [
+     550,
+     1146,
+     839,
+     1252
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_014.png"
+ },
+ {
+  "document_id": "SYN_015",
+  "writer_id": "SYN03",
+  "source": "synthetic_digital",
+  "paper_brightness": 238,
+  "fields": {
+   "doctor_name": {
+    "text": "Yuda Saputra",
+    "bbox": [
+     329,
+     122,
+     696,
+     160
+    ],
+    "raw": "dr. Yuda Saputra, Sp.JP",
+    "label": "",
+    "line_bbox": [
+     329,
+     122,
+     696,
+     160
+    ]
+   },
+   "sip": {
+    "text": "440/9159/DPMPTSP/2025",
+    "bbox": [
+     395,
+     182,
+     798,
+     220
+    ],
+    "raw": "440/9159/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     328,
+     182,
+     798,
+     220
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-06-25",
+    "bbox": [
+     59,
+     1301,
+     292,
+     1343
+    ],
+    "raw": "Tgl. 25-6-2025",
+    "label": "",
+    "line_bbox": [
+     59,
+     1301,
+     292,
+     1343
+    ]
+   },
+   "patient_name": {
+    "text": "Hana Rahman",
+    "bbox": [
+     172,
+     544,
+     396,
+     581
+    ],
+    "raw": "Hana Rahman",
+    "label": "Nama: ",
+    "line_bbox": [
+     60,
+     544,
+     396,
+     581
+    ]
+   },
+   "patient_age": {
+    "text": "17",
+    "bbox": [
+     145,
+     608,
+     188,
+     640
+    ],
+    "raw": "17",
+    "label": "Usia: ",
+    "line_bbox": [
+     60,
+     608,
+     188,
+     641
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     109,
+     673,
+     129,
+     698
+    ],
+    "raw": "P",
+    "label": "JK: ",
+    "line_bbox": [
+     53,
+     673,
+     129,
+     708
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     556,
+     1081,
+     780,
+     1178
+    ],
+    "raw": "",
+    "line_bbox": [
+     556,
+     1081,
+     780,
+     1178
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_015.png"
+ },
+ {
+  "document_id": "SYN_016",
+  "writer_id": "SYN04",
+  "source": "synthetic_digital",
+  "paper_brightness": 245,
+  "fields": {
+   "doctor_name": {
+    "text": "Fajar Wijaya",
+    "bbox": [
+     559,
+     138,
+     877,
+     170
+    ],
+    "raw": "dr. Fajar Wijaya, Sp.OG",
+    "label": "",
+    "line_bbox": [
+     559,
+     138,
+     877,
+     170
+    ]
+   },
+   "sip": {
+    "text": "487/7166/DPMPTSP/2026",
+    "bbox": [
+     600,
+     195,
+     947,
+     223
+    ],
+    "raw": "487/7166/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     538,
+     195,
+     947,
+     223
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-11-05",
+    "bbox": [
+     619,
+     363,
+     812,
+     396
+    ],
+    "raw": "Tgl. 5-11-2026",
+    "label": "",
+    "line_bbox": [
+     619,
+     363,
+     812,
+     396
+    ]
+   },
+   "patient_name": {
+    "text": "Zahra Utami",
+    "bbox": [
+     103,
+     441,
+     271,
+     466
+    ],
+    "raw": "Zahra Utami",
+    "label": "Pt. ",
+    "line_bbox": [
+     57,
+     438,
+     271,
+     466
+    ]
+   },
+   "patient_age": {
+    "text": "41",
+    "bbox": [
+     58,
+     498,
+     123,
+     522
+    ],
+    "raw": "41 th",
+    "label": "",
+    "line_bbox": [
+     58,
+     498,
+     123,
+     522
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     113,
+     555,
+     171,
+     579
+    ],
+    "raw": "Pria",
+    "label": "JK: ",
+    "line_bbox": [
+     58,
+     555,
+     171,
+     581
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     569,
+     1146,
+     834,
+     1239
+    ],
+    "raw": "",
+    "line_bbox": [
+     569,
+     1146,
+     834,
+     1239
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_016.png"
+ },
+ {
+  "document_id": "SYN_017",
+  "writer_id": "SYN05",
+  "source": "synthetic_digital",
+  "paper_brightness": 246,
+  "fields": {
+   "doctor_name": {
+    "text": "Wulan Nugroho",
+    "bbox": [
+     154,
+     69,
+     372,
+     109
+    ],
+    "raw": "dr. Wulan Nugroho",
+    "label": "Dokter: ",
+    "line_bbox": [
+     59,
+     69,
+     372,
+     109
+    ]
+   },
+   "sip": {
+    "text": "446/5295/DPMPTSP/2025",
+    "bbox": [
+     125,
+     128,
+     433,
+     168
+    ],
+    "raw": "446/5295/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     60,
+     128,
+     433,
+     168
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-02-16",
+    "bbox": [
+     618,
+     355,
+     919,
+     393
+    ],
+    "raw": "Jakarta, 16 Februari 2025",
+    "label": "",
+    "line_bbox": [
+     618,
+     355,
+     919,
+     393
+    ]
+   },
+   "patient_name": {
+    "text": "Sari Permata",
+    "bbox": [
+     158,
+     529,
+     310,
+     563
+    ],
+    "raw": "Sari Permata",
+    "label": "Pt. ",
+    "line_bbox": [
+     119,
+     529,
+     310,
+     565
+    ]
+   },
+   "patient_age": {
+    "text": "47",
+    "bbox": [
+     188,
+     593,
+     220,
+     621
+    ],
+    "raw": "47",
+    "label": "Usia: ",
+    "line_bbox": [
+     120,
+     593,
+     220,
+     630
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     179,
+     651,
+     278,
+     686
+    ],
+    "raw": "Laki-laki",
+    "label": "Sex: ",
+    "line_bbox": [
+     119,
+     651,
+     278,
+     688
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     555,
+     1111,
+     800,
+     1242
+    ],
+    "raw": "",
+    "line_bbox": [
+     555,
+     1111,
+     800,
+     1242
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_017.png"
+ },
+ {
+  "document_id": "SYN_018",
+  "writer_id": "SYN06",
+  "source": "synthetic_digital",
+  "paper_brightness": 250,
+  "fields": {
+   "doctor_name": {
+    "text": "Maya Kusuma",
+    "bbox": [
+     202,
+     156,
+     492,
+     197
+    ],
+    "raw": "dr. Maya Kusuma",
+    "label": "Dokter: ",
+    "line_bbox": [
+     61,
+     152,
+     492,
+     198
+    ]
+   },
+   "sip": {
+    "text": "514/1755/DPMPTSP/2026",
+    "bbox": [
+     143,
+     221,
+     606,
+     273
+    ],
+    "raw": "514/1755/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     59,
+     221,
+     606,
+     273
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-01-06",
+    "bbox": [
+     59,
+     1308,
+     274,
+     1352
+    ],
+    "raw": "06/01/2026",
+    "label": "",
+    "line_bbox": [
+     59,
+     1308,
+     274,
+     1352
+    ]
+   },
+   "patient_name": {
+    "text": "Budi Utami",
+    "bbox": [
+     188,
+     469,
+     375,
+     511
+    ],
+    "raw": "Budi Utami",
+    "label": "Pasien: ",
+    "line_bbox": [
+     59,
+     469,
+     375,
+     511
+    ]
+   },
+   "patient_age": {
+    "text": "26",
+    "bbox": [
+     165,
+     542,
+     317,
+     586
+    ],
+    "raw": "26 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     61,
+     542,
+     317,
+     586
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     125,
+     613,
+     145,
+     644
+    ],
+    "raw": "P",
+    "label": "JK: ",
+    "line_bbox": [
+     60,
+     613,
+     145,
+     654
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     575,
+     1204,
+     816,
+     1310
+    ],
+    "raw": "",
+    "line_bbox": [
+     575,
+     1204,
+     816,
+     1310
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_018.png"
+ },
+ {
+  "document_id": "SYN_019",
+  "writer_id": "SYN07",
+  "source": "synthetic_digital",
+  "paper_brightness": 250,
+  "fields": {
+   "doctor_name": {
+    "text": "Citra Wijaya",
+    "bbox": [
+     580,
+     145,
+     951,
+     183
+    ],
+    "raw": "dr. Citra Wijaya, Sp.KK",
+    "label": "Dokter: ",
+    "line_bbox": [
+     453,
+     145,
+     951,
+     183
+    ]
+   },
+   "sip": {
+    "text": "620/1833/DPMPTSP/2026",
+    "bbox": [
+     541,
+     205,
+     950,
+     238
+    ],
+    "raw": "620/1833/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     457,
+     205,
+     950,
+     238
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-08-24",
+    "bbox": [
+     57,
+     1304,
+     238,
+     1334
+    ],
+    "raw": "24/08/2026",
+    "label": "",
+    "line_bbox": [
+     57,
+     1304,
+     238,
+     1334
+    ]
+   },
+   "patient_name": {
+    "text": "Rangga Lestari",
+    "bbox": [
+     178,
+     494,
+     421,
+     530
+    ],
+    "raw": "Rangga Lestari",
+    "label": "Pasien: ",
+    "line_bbox": [
+     57,
+     494,
+     421,
+     530
+    ]
+   },
+   "patient_age": {
+    "text": "71",
+    "bbox": [
+     61,
+     555,
+     139,
+     584
+    ],
+    "raw": "71 th",
+    "label": "",
+    "line_bbox": [
+     60,
+     555,
+     139,
+     584
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     132,
+     618,
+     154,
+     644
+    ],
+    "raw": "L",
+    "label": "Sex: ",
+    "line_bbox": [
+     60,
+     617,
+     154,
+     646
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     568,
+     1076,
+     854,
+     1190
+    ],
+    "raw": "",
+    "line_bbox": [
+     568,
+     1076,
+     854,
+     1190
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_019.png"
+ },
+ {
+  "document_id": "SYN_020",
+  "writer_id": "SYN08",
+  "source": "synthetic_digital",
+  "paper_brightness": 241,
+  "fields": {
+   "doctor_name": {
+    "text": "Dewi Hakim",
+    "bbox": [
+     329,
+     76,
+     700,
+     118
+    ],
+    "raw": "dr. Dewi Hakim, Sp.PD",
+    "label": "",
+    "line_bbox": [
+     329,
+     76,
+     700,
+     118
+    ]
+   },
+   "sip": {
+    "text": "603/9129/DPMPTSP/2025",
+    "bbox": [
+     411,
+     140,
+     825,
+     184
+    ],
+    "raw": "603/9129/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     329,
+     140,
+     825,
+     184
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-02-16",
+    "bbox": [
+     618,
+     360,
+     862,
+     398
+    ],
+    "raw": "Tgl. 16-2-2025",
+    "label": "",
+    "line_bbox": [
+     618,
+     360,
+     862,
+     398
+    ]
+   },
+   "patient_name": {
+    "text": "Yuda Hakim",
+    "bbox": [
+     184,
+     486,
+     383,
+     522
+    ],
+    "raw": "Yuda Hakim",
+    "label": "Pasien: ",
+    "line_bbox": [
+     59,
+     485,
+     383,
+     522
+    ]
+   },
+   "patient_age": {
+    "text": "41",
+    "bbox": [
+     148,
+     546,
+     186,
+     578
+    ],
+    "raw": "41",
+    "label": "Usia: ",
+    "line_bbox": [
+     60,
+     546,
+     186,
+     586
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     109,
+     610,
+     133,
+     636
+    ],
+    "raw": "P",
+    "label": "JK: ",
+    "line_bbox": [
+     50,
+     610,
+     133,
+     650
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     573,
+     1179,
+     789,
+     1302
+    ],
+    "raw": "",
+    "line_bbox": [
+     573,
+     1179,
+     789,
+     1302
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_020.png"
+ },
+ {
+  "document_id": "SYN_021",
+  "writer_id": "SYN09",
+  "source": "synthetic_digital",
+  "paper_brightness": 249,
+  "fields": {
+   "doctor_name": {
+    "text": "Nanda Saputra",
+    "bbox": [
+     524,
+     124,
+     952,
+     169
+    ],
+    "raw": "dr. Nanda Saputra, Sp.KK",
+    "label": "",
+    "line_bbox": [
+     524,
+     124,
+     952,
+     169
+    ]
+   },
+   "sip": {
+    "text": "877/1659/DPMPTSP/2025",
+    "bbox": [
+     510,
+     197,
+     942,
+     236
+    ],
+    "raw": "877/1659/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     432,
+     197,
+     942,
+     236
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-09-14",
+    "bbox": [
+     600,
+     277,
+     840,
+     321
+    ],
+    "raw": "Tgl. 14-9-2025",
+    "label": "",
+    "line_bbox": [
+     600,
+     277,
+     840,
+     321
+    ]
+   },
+   "patient_age": {
+    "text": "42",
+    "bbox": [
+     59,
+     489,
+     139,
+     519
+    ],
+    "raw": "42 th",
+    "label": "",
+    "line_bbox": [
+     59,
+     489,
+     139,
+     519
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     131,
+     558,
+     278,
+     595
+    ],
+    "raw": "Laki-laki",
+    "label": "Sex: ",
+    "line_bbox": [
+     58,
+     558,
+     278,
+     595
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     81,
+     1116,
+     313,
+     1187
+    ],
+    "raw": "",
+    "line_bbox": [
+     81,
+     1116,
+     313,
+     1187
+    ]
+   },
+   "patient_name": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": false,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "patient_name",
+  "image_path": "data/synthetic/clean/SYN_021.png"
+ },
+ {
+  "document_id": "SYN_022",
+  "writer_id": "SYN10",
+  "source": "synthetic_digital",
+  "paper_brightness": 250,
+  "fields": {
+   "doctor_name": {
+    "text": "Fajar Utami",
+    "bbox": [
+     650,
+     82,
+     917,
+     122
+    ],
+    "raw": "dr. Fajar Utami, Sp.OG",
+    "label": "Dokter: ",
+    "line_bbox": [
+     559,
+     82,
+     917,
+     122
+    ]
+   },
+   "sip": {
+    "text": "947/4983/DPMPTSP/2026",
+    "bbox": [
+     624,
+     140,
+     932,
+     175
+    ],
+    "raw": "947/4983/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     559,
+     138,
+     932,
+     175
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-01-07",
+    "bbox": [
+     599,
+     189,
+     730,
+     228
+    ],
+    "raw": "07/01/2026",
+    "label": "",
+    "line_bbox": [
+     599,
+     189,
+     730,
+     228
+    ]
+   },
+   "patient_name": {
+    "text": "Sari Lestari",
+    "bbox": [
+     217,
+     396,
+     348,
+     435
+    ],
+    "raw": "Sari Lestari",
+    "label": "Pasien: ",
+    "line_bbox": [
+     119,
+     396,
+     348,
+     435
+    ]
+   },
+   "patient_age": {
+    "text": "34",
+    "bbox": [
+     118,
+     455,
+     179,
+     493
+    ],
+    "raw": "34 th",
+    "label": "",
+    "line_bbox": [
+     118,
+     455,
+     179,
+     493
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     293,
+     514,
+     339,
+     549
+    ],
+    "raw": "Pria",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     118,
+     514,
+     339,
+     549
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     72,
+     1091,
+     316,
+     1226
+    ],
+    "raw": "",
+    "line_bbox": [
+     72,
+     1091,
+     316,
+     1226
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_022.png"
+ },
+ {
+  "document_id": "SYN_023",
+  "writer_id": "SYN11",
+  "source": "synthetic_digital",
+  "paper_brightness": 245,
+  "fields": {
+   "doctor_name": {
+    "text": "Dewi Kusuma",
+    "bbox": [
+     646,
+     113,
+     944,
+     150
+    ],
+    "raw": "dr. Dewi Kusuma",
+    "label": "Dokter: ",
+    "line_bbox": [
+     499,
+     113,
+     944,
+     150
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-08-17",
+    "bbox": [
+     472,
+     208,
+     948,
+     251
+    ],
+    "raw": "Jakarta, 17 Agustus 2025",
+    "label": "",
+    "line_bbox": [
+     472,
+     208,
+     948,
+     251
+    ]
+   },
+   "patient_name": {
+    "text": "Lestari Saputra",
+    "bbox": [
+     241,
+     465,
+     533,
+     509
+    ],
+    "raw": "Lestari Saputra",
+    "label": "Nama: ",
+    "line_bbox": [
+     120,
+     465,
+     533,
+     509
+    ]
+   },
+   "patient_age": {
+    "text": "74",
+    "bbox": [
+     119,
+     536,
+     219,
+     572
+    ],
+    "raw": "74 th",
+    "label": "",
+    "line_bbox": [
+     119,
+     536,
+     219,
+     572
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     190,
+     608,
+     319,
+     647
+    ],
+    "raw": "Wanita",
+    "label": "JK: ",
+    "line_bbox": [
+     119,
+     607,
+     319,
+     647
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     86,
+     1110,
+     330,
+     1216
+    ],
+    "raw": "",
+    "line_bbox": [
+     86,
+     1110,
+     330,
+     1216
+    ]
+   },
+   "sip": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": false,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "sip",
+  "image_path": "data/synthetic/clean/SYN_023.png"
+ },
+ {
+  "document_id": "SYN_024",
+  "writer_id": "SYN12",
+  "source": "synthetic_digital",
+  "paper_brightness": 246,
+  "fields": {
+   "doctor_name": {
+    "text": "Gita Nugroho",
+    "bbox": [
+     329,
+     103,
+     784,
+     142
+    ],
+    "raw": "dr. Gita Nugroho, Sp.OG",
+    "label": "",
+    "line_bbox": [
+     329,
+     103,
+     784,
+     142
+    ]
+   },
+   "sip": {
+    "text": "459/2380/DPMPTSP/2025",
+    "bbox": [
+     424,
+     171,
+     904,
+     209
+    ],
+    "raw": "459/2380/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     330,
+     171,
+     904,
+     209
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-05-02",
+    "bbox": [
+     600,
+     273,
+     805,
+     311
+    ],
+    "raw": "02/05/2025",
+    "label": "",
+    "line_bbox": [
+     600,
+     273,
+     805,
+     311
+    ]
+   },
+   "patient_name": {
+    "text": "Citra Pratama",
+    "bbox": [
+     200,
+     479,
+     457,
+     516
+    ],
+    "raw": "Citra Pratama",
+    "label": "Pasien: ",
+    "line_bbox": [
+     57,
+     479,
+     457,
+     516
+    ]
+   },
+   "patient_age": {
+    "text": "77",
+    "bbox": [
+     178,
+     549,
+     338,
+     587
+    ],
+    "raw": "77 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     63,
+     549,
+     338,
+     587
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     322,
+     619,
+     347,
+     648
+    ],
+    "raw": "L",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     52,
+     615,
+     347,
+     659
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     574,
+     1165,
+     841,
+     1253
+    ],
+    "raw": "",
+    "line_bbox": [
+     574,
+     1165,
+     841,
+     1253
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_024.png"
+ },
+ {
+  "document_id": "SYN_025",
+  "writer_id": "SYN01",
+  "source": "synthetic_digital",
+  "paper_brightness": 243,
+  "fields": {
+   "doctor_name": {
+    "text": "Putri Rahman",
+    "bbox": [
+     561,
+     145,
+     938,
+     185
+    ],
+    "raw": "dr. Putri Rahman, Sp.OG",
+    "label": "",
+    "line_bbox": [
+     560,
+     145,
+     938,
+     185
+    ]
+   },
+   "sip": {
+    "text": "861/2594/DPMPTSP/2025",
+    "bbox": [
+     525,
+     209,
+     946,
+     249
+    ],
+    "raw": "861/2594/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     449,
+     209,
+     946,
+     249
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-09-08",
+    "bbox": [
+     60,
+     1305,
+     499,
+     1352
+    ],
+    "raw": "Jakarta, 8 September 2025",
+    "label": "",
+    "line_bbox": [
+     60,
+     1305,
+     499,
+     1352
+    ]
+   },
+   "patient_name": {
+    "text": "Okta Kusuma",
+    "bbox": [
+     172,
+     448,
+     375,
+     483
+    ],
+    "raw": "Okta Kusuma",
+    "label": "Pt. ",
+    "line_bbox": [
+     120,
+     448,
+     375,
+     483
+    ]
+   },
+   "patient_age": {
+    "text": "55",
+    "bbox": [
+     120,
+     509,
+     208,
+     546
+    ],
+    "raw": "55 th",
+    "label": "",
+    "line_bbox": [
+     120,
+     509,
+     208,
+     546
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     200,
+     580,
+     262,
+     612
+    ],
+    "raw": "Pria",
+    "label": "Sex: ",
+    "line_bbox": [
+     120,
+     580,
+     262,
+     612
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     559,
+     1137,
+     763,
+     1232
+    ],
+    "raw": "",
+    "line_bbox": [
+     559,
+     1137,
+     763,
+     1232
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_025.png"
+ },
+ {
+  "document_id": "SYN_026",
+  "writer_id": "SYN02",
+  "source": "synthetic_digital",
+  "paper_brightness": 242,
+  "fields": {
+   "doctor_name": {
+    "text": "Yuda Nugroho",
+    "bbox": [
+     58,
+     129,
+     592,
+     178
+    ],
+    "raw": "dr. Yuda Nugroho, Sp.KK",
+    "label": "",
+    "line_bbox": [
+     58,
+     129,
+     592,
+     178
+    ]
+   },
+   "sip": {
+    "text": "793/7896/DPMPTSP/2026",
+    "bbox": [
+     170,
+     203,
+     708,
+     248
+    ],
+    "raw": "793/7896/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     59,
+     203,
+     708,
+     248
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-05-05",
+    "bbox": [
+     60,
+     1302,
+     337,
+     1345
+    ],
+    "raw": "Tgl. 5-5-2026",
+    "label": "",
+    "line_bbox": [
+     60,
+     1302,
+     337,
+     1345
+    ]
+   },
+   "patient_name": {
+    "text": "Citra Santoso",
+    "bbox": [
+     265,
+     505,
+     548,
+     543
+    ],
+    "raw": "Citra Santoso",
+    "label": "Nama: ",
+    "line_bbox": [
+     117,
+     505,
+     548,
+     545
+    ]
+   },
+   "patient_age": {
+    "text": "60",
+    "bbox": [
+     120,
+     578,
+     225,
+     616
+    ],
+    "raw": "60 th",
+    "label": "",
+    "line_bbox": [
+     120,
+     578,
+     225,
+     616
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     185,
+     643,
+     366,
+     687
+    ],
+    "raw": "Laki-laki",
+    "label": "JK: ",
+    "line_bbox": [
+     111,
+     643,
+     366,
+     692
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     550,
+     1116,
+     777,
+     1216
+    ],
+    "raw": "",
+    "line_bbox": [
+     550,
+     1116,
+     777,
+     1216
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_026.png"
+ },
+ {
+  "document_id": "SYN_027",
+  "writer_id": "SYN03",
+  "source": "synthetic_digital",
+  "paper_brightness": 245,
+  "fields": {
+   "doctor_name": {
+    "text": "Indra Hakim",
+    "bbox": [
+     685,
+     122,
+     931,
+     159
+    ],
+    "raw": "dr. Indra Hakim",
+    "label": "Dokter: ",
+    "line_bbox": [
+     559,
+     122,
+     931,
+     159
+    ]
+   },
+   "sip": {
+    "text": "484/9322/DPMPTSP/2026",
+    "bbox": [
+     541,
+     185,
+     945,
+     226
+    ],
+    "raw": "484/9322/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     476,
+     185,
+     945,
+     226
+    ]
+   },
+   "patient_name": {
+    "text": "Budi Lestari",
+    "bbox": [
+     107,
+     529,
+     298,
+     562
+    ],
+    "raw": "Budi Lestari",
+    "label": "Pt. ",
+    "line_bbox": [
+     59,
+     529,
+     298,
+     562
+    ]
+   },
+   "patient_age": {
+    "text": "71",
+    "bbox": [
+     147,
+     590,
+     182,
+     619
+    ],
+    "raw": "71",
+    "label": "Usia: ",
+    "line_bbox": [
+     60,
+     588,
+     182,
+     620
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     136,
+     657,
+     153,
+     682
+    ],
+    "raw": "L",
+    "label": "Sex: ",
+    "line_bbox": [
+     58,
+     655,
+     153,
+     685
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     570,
+     1092,
+     835,
+     1167
+    ],
+    "raw": "",
+    "line_bbox": [
+     570,
+     1092,
+     835,
+     1167
+    ]
+   },
+   "prescription_date": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": false,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "prescription_date",
+  "image_path": "data/synthetic/clean/SYN_027.png"
+ },
+ {
+  "document_id": "SYN_028",
+  "writer_id": "SYN04",
+  "source": "synthetic_digital",
+  "paper_brightness": 248,
+  "fields": {
+   "doctor_name": {
+    "text": "Citra Nugroho",
+    "bbox": [
+     59,
+     128,
+     395,
+     163
+    ],
+    "raw": "dr. Citra Nugroho, Sp.KK",
+    "label": "",
+    "line_bbox": [
+     59,
+     128,
+     395,
+     163
+    ]
+   },
+   "sip": {
+    "text": "507/1239/DPMPTSP/2025",
+    "bbox": [
+     121,
+     188,
+     466,
+     218
+    ],
+    "raw": "507/1239/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     58,
+     188,
+     466,
+     218
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-01-24",
+    "bbox": [
+     619,
+     363,
+     945,
+     391
+    ],
+    "raw": "Jakarta, 24 Januari 2025",
+    "label": "",
+    "line_bbox": [
+     619,
+     363,
+     945,
+     391
+    ]
+   },
+   "patient_name": {
+    "text": "Putri Kusuma",
+    "bbox": [
+     153,
+     473,
+     332,
+     499
+    ],
+    "raw": "Putri Kusuma",
+    "label": "Nama: ",
+    "line_bbox": [
+     57,
+     472,
+     332,
+     499
+    ]
+   },
+   "patient_age": {
+    "text": "36",
+    "bbox": [
+     137,
+     533,
+     169,
+     557
+    ],
+    "raw": "36",
+    "label": "Usia: ",
+    "line_bbox": [
+     61,
+     533,
+     169,
+     557
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     566,
+     1113,
+     822,
+     1218
+    ],
+    "raw": "",
+    "line_bbox": [
+     566,
+     1113,
+     822,
+     1218
+    ]
+   },
+   "patient_gender": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": false
+  },
+  "complete": false,
+  "missing_field": "patient_gender",
+  "image_path": "data/synthetic/clean/SYN_028.png"
+ },
+ {
+  "document_id": "SYN_029",
+  "writer_id": "SYN05",
+  "source": "synthetic_digital",
+  "paper_brightness": 245,
+  "fields": {
+   "doctor_name": {
+    "text": "Tono Wijaya",
+    "bbox": [
+     559,
+     125,
+     835,
+     170
+    ],
+    "raw": "dr. Tono Wijaya, Sp.KK",
+    "label": "",
+    "line_bbox": [
+     559,
+     125,
+     835,
+     170
+    ]
+   },
+   "sip": {
+    "text": "811/8094/DPMPTSP/2026",
+    "bbox": [
+     625,
+     186,
+     931,
+     221
+    ],
+    "raw": "811/8094/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     559,
+     182,
+     931,
+     226
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-04-14",
+    "bbox": [
+     599,
+     255,
+     729,
+     293
+    ],
+    "raw": "14/04/2026",
+    "label": "",
+    "line_bbox": [
+     599,
+     255,
+     729,
+     293
+    ]
+   },
+   "patient_name": {
+    "text": "Adi Kusuma",
+    "bbox": [
+     156,
+     395,
+     300,
+     431
+    ],
+    "raw": "Adi Kusuma",
+    "label": "Pt. ",
+    "line_bbox": [
+     119,
+     395,
+     300,
+     431
+    ]
+   },
+   "patient_age": {
+    "text": "64",
+    "bbox": [
+     119,
+     457,
+     179,
+     493
+    ],
+    "raw": "64 th",
+    "label": "",
+    "line_bbox": [
+     119,
+     457,
+     179,
+     493
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     170,
+     517,
+     270,
+     553
+    ],
+    "raw": "Laki-laki",
+    "label": "JK: ",
+    "line_bbox": [
+     119,
+     517,
+     270,
+     553
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     565,
+     1090,
+     797,
+     1197
+    ],
+    "raw": "",
+    "line_bbox": [
+     565,
+     1090,
+     797,
+     1197
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_029.png"
+ },
+ {
+  "document_id": "SYN_030",
+  "writer_id": "SYN06",
+  "source": "synthetic_digital",
+  "paper_brightness": 247,
+  "fields": {
+   "doctor_name": {
+    "text": "Rangga Utami",
+    "bbox": [
+     533,
+     85,
+     949,
+     140
+    ],
+    "raw": "dr. Rangga Utami, Sp.JP",
+    "label": "",
+    "line_bbox": [
+     533,
+     85,
+     949,
+     140
+    ]
+   },
+   "sip": {
+    "text": "525/4893/DPMPTSP/2026",
+    "bbox": [
+     468,
+     157,
+     942,
+     214
+    ],
+    "raw": "525/4893/DPMPTSP/2026",
+    "label": "SIP: ",
+    "line_bbox": [
+     386,
+     157,
+     942,
+     214
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-06-24",
+    "bbox": [
+     59,
+     1300,
+     280,
+     1348
+    ],
+    "raw": "24/06/2026",
+    "label": "",
+    "line_bbox": [
+     59,
+     1300,
+     280,
+     1348
+    ]
+   },
+   "patient_name": {
+    "text": "Citra Saputra",
+    "bbox": [
+     113,
+     458,
+     352,
+     505
+    ],
+    "raw": "Citra Saputra",
+    "label": "Pt. ",
+    "line_bbox": [
+     59,
+     455,
+     352,
+     505
+    ]
+   },
+   "patient_age": {
+    "text": "6",
+    "bbox": [
+     164,
+     529,
+     294,
+     581
+    ],
+    "raw": "6 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     61,
+     529,
+     294,
+     581
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     146,
+     605,
+     166,
+     636
+    ],
+    "raw": "L",
+    "label": "Sex: ",
+    "line_bbox": [
+     62,
+     605,
+     166,
+     650
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     567,
+     1125,
+     836,
+     1240
+    ],
+    "raw": "",
+    "line_bbox": [
+     567,
+     1125,
+     836,
+     1240
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_030.png"
+ },
+ {
+  "document_id": "SYN_031",
+  "writer_id": "SYN07",
+  "source": "synthetic_digital",
+  "paper_brightness": 249,
+  "fields": {
+   "doctor_name": {
+    "text": "Citra Pratama",
+    "bbox": [
+     576,
+     83,
+     948,
+     116
+    ],
+    "raw": "dr. Citra Pratama, Sp.A",
+    "label": "Dokter: ",
+    "line_bbox": [
+     449,
+     81,
+     948,
+     116
+    ]
+   },
+   "sip": {
+    "text": "977/5956/DPMPTSP/2025",
+    "bbox": [
+     538,
+     140,
+     946,
+     172
+    ],
+    "raw": "977/5956/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     467,
+     140,
+     946,
+     172
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-04-22",
+    "bbox": [
+     597,
+     201,
+     776,
+     234
+    ],
+    "raw": "22/04/2025",
+    "label": "",
+    "line_bbox": [
+     597,
+     201,
+     776,
+     234
+    ]
+   },
+   "patient_name": {
+    "text": "Budi Santoso",
+    "bbox": [
+     238,
+     491,
+     447,
+     523
+    ],
+    "raw": "Budi Santoso",
+    "label": "Pasien: ",
+    "line_bbox": [
+     117,
+     491,
+     447,
+     523
+    ]
+   },
+   "patient_age": {
+    "text": "57",
+    "bbox": [
+     208,
+     553,
+     248,
+     580
+    ],
+    "raw": "57",
+    "label": "Usia: ",
+    "line_bbox": [
+     121,
+     551,
+     248,
+     584
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     192,
+     611,
+     258,
+     638
+    ],
+    "raw": "Pria",
+    "label": "Sex: ",
+    "line_bbox": [
+     120,
+     611,
+     258,
+     641
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     575,
+     1165,
+     848,
+     1248
+    ],
+    "raw": "",
+    "line_bbox": [
+     575,
+     1165,
+     848,
+     1248
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_031.png"
+ },
+ {
+  "document_id": "SYN_032",
+  "writer_id": "SYN08",
+  "source": "synthetic_digital",
+  "paper_brightness": 242,
+  "fields": {
+   "doctor_name": {
+    "text": "Nanda Rahman",
+    "bbox": [
+     460,
+     82,
+     888,
+     120
+    ],
+    "raw": "dr. Nanda Rahman, Sp.KK",
+    "label": "Dokter: ",
+    "line_bbox": [
+     330,
+     82,
+     888,
+     121
+    ]
+   },
+   "sip": {
+    "text": "583/2891/DPMPTSP/2025",
+    "bbox": [
+     398,
+     144,
+     817,
+     185
+    ],
+    "raw": "583/2891/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     329,
+     144,
+     817,
+     185
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-03-21",
+    "bbox": [
+     618,
+     359,
+     808,
+     398
+    ],
+    "raw": "21/03/2025",
+    "label": "",
+    "line_bbox": [
+     618,
+     359,
+     808,
+     398
+    ]
+   },
+   "patient_name": {
+    "text": "Putri Wijaya",
+    "bbox": [
+     186,
+     520,
+     383,
+     562
+    ],
+    "raw": "Putri Wijaya",
+    "label": "Pasien: ",
+    "line_bbox": [
+     59,
+     520,
+     383,
+     562
+    ]
+   },
+   "patient_age": {
+    "text": "63",
+    "bbox": [
+     162,
+     584,
+     308,
+     623
+    ],
+    "raw": "63 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     60,
+     582,
+     308,
+     623
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     106,
+     652,
+     124,
+     680
+    ],
+    "raw": "L",
+    "label": "JK: ",
+    "line_bbox": [
+     51,
+     650,
+     124,
+     685
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     549,
+     1148,
+     799,
+     1244
+    ],
+    "raw": "",
+    "line_bbox": [
+     549,
+     1148,
+     799,
+     1244
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_032.png"
+ },
+ {
+  "document_id": "SYN_033",
+  "writer_id": "SYN09",
+  "source": "synthetic_digital",
+  "paper_brightness": 244,
+  "fields": {
+   "doctor_name": {
+    "text": "Fajar Kusuma",
+    "bbox": [
+     59,
+     143,
+     347,
+     179
+    ],
+    "raw": "dr. Fajar Kusuma",
+    "label": "",
+    "line_bbox": [
+     59,
+     143,
+     347,
+     179
+    ]
+   },
+   "sip": {
+    "text": "568/5880/DPMPTSP/2026",
+    "bbox": [
+     146,
+     213,
+     581,
+     252
+    ],
+    "raw": "568/5880/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     58,
+     213,
+     581,
+     252
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-02-26",
+    "bbox": [
+     58,
+     1302,
+     243,
+     1342
+    ],
+    "raw": "26/02/2026",
+    "label": "",
+    "line_bbox": [
+     58,
+     1302,
+     243,
+     1342
+    ]
+   },
+   "patient_name": {
+    "text": "Indra Saputra",
+    "bbox": [
+     186,
+     505,
+     413,
+     540
+    ],
+    "raw": "Indra Saputra",
+    "label": "Pasien: ",
+    "line_bbox": [
+     58,
+     505,
+     413,
+     540
+    ]
+   },
+   "patient_age": {
+    "text": "22",
+    "bbox": [
+     162,
+     577,
+     303,
+     608
+    ],
+    "raw": "22 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     62,
+     577,
+     303,
+     609
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     298,
+     652,
+     367,
+     688
+    ],
+    "raw": "Pria",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     58,
+     646,
+     367,
+     688
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     554,
+     1173,
+     829,
+     1270
+    ],
+    "raw": "",
+    "line_bbox": [
+     554,
+     1173,
+     829,
+     1270
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_033.png"
+ },
+ {
+  "document_id": "SYN_034",
+  "writer_id": "SYN10",
+  "source": "synthetic_digital",
+  "paper_brightness": 239,
+  "fields": {
+   "doctor_name": {
+    "text": "Citra Lestari",
+    "bbox": [
+     156,
+     94,
+     422,
+     131
+    ],
+    "raw": "dr. Citra Lestari, Sp.JP",
+    "label": "Dokter: ",
+    "line_bbox": [
+     59,
+     94,
+     422,
+     131
+    ]
+   },
+   "sip": {
+    "text": "893/6897/DPMPTSP/2026",
+    "bbox": [
+     116,
+     150,
+     422,
+     191
+    ],
+    "raw": "893/6897/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     59,
+     150,
+     422,
+     192
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-05-08",
+    "bbox": [
+     599,
+     194,
+     730,
+     228
+    ],
+    "raw": "08/05/2026",
+    "label": "",
+    "line_bbox": [
+     599,
+     194,
+     730,
+     228
+    ]
+   },
+   "patient_name": {
+    "text": "Joko Santoso",
+    "bbox": [
+     216,
+     401,
+     374,
+     440
+    ],
+    "raw": "Joko Santoso",
+    "label": "Pasien: ",
+    "line_bbox": [
+     119,
+     401,
+     374,
+     440
+    ]
+   },
+   "patient_age": {
+    "text": "59",
+    "bbox": [
+     119,
+     459,
+     177,
+     497
+    ],
+    "raw": "59 th",
+    "label": "",
+    "line_bbox": [
+     119,
+     459,
+     177,
+     497
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     166,
+     518,
+     264,
+     555
+    ],
+    "raw": "Laki-laki",
+    "label": "JK: ",
+    "line_bbox": [
+     118,
+     518,
+     264,
+     555
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     548,
+     1194,
+     823,
+     1302
+    ],
+    "raw": "",
+    "line_bbox": [
+     548,
+     1194,
+     823,
+     1302
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_034.png"
+ },
+ {
+  "document_id": "SYN_035",
+  "writer_id": "SYN11",
+  "source": "synthetic_digital",
+  "paper_brightness": 241,
+  "fields": {
+   "doctor_name": {
+    "text": "Budi Saputra",
+    "bbox": [
+     643,
+     91,
+     943,
+     133
+    ],
+    "raw": "dr. Budi Saputra",
+    "label": "Dokter: ",
+    "line_bbox": [
+     495,
+     91,
+     943,
+     133
+    ]
+   },
+   "sip": {
+    "text": "603/2666/DPMPTSP/2025",
+    "bbox": [
+     443,
+     160,
+     944,
+     202
+    ],
+    "raw": "603/2666/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     346,
+     160,
+     944,
+     202
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-04-01",
+    "bbox": [
+     60,
+     1306,
+     454,
+     1356
+    ],
+    "raw": "Jakarta, 1 April 2025",
+    "label": "",
+    "line_bbox": [
+     60,
+     1306,
+     454,
+     1356
+    ]
+   },
+   "patient_name": {
+    "text": "Fajar Nugroho",
+    "bbox": [
+     252,
+     482,
+     517,
+     531
+    ],
+    "raw": "Fajar Nugroho",
+    "label": "Pasien: ",
+    "line_bbox": [
+     119,
+     482,
+     517,
+     531
+    ]
+   },
+   "patient_age": {
+    "text": "2",
+    "bbox": [
+     218,
+     560,
+     238,
+     590
+    ],
+    "raw": "2",
+    "label": "Usia: ",
+    "line_bbox": [
+     121,
+     556,
+     238,
+     591
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     189,
+     630,
+     383,
+     669
+    ],
+    "raw": "Perempuan",
+    "label": "JK: ",
+    "line_bbox": [
+     120,
+     629,
+     383,
+     669
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     93,
+     1133,
+     351,
+     1213
+    ],
+    "raw": "",
+    "line_bbox": [
+     93,
+     1133,
+     351,
+     1213
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_035.png"
+ },
+ {
+  "document_id": "SYN_036",
+  "writer_id": "SYN12",
+  "source": "synthetic_digital",
+  "paper_brightness": 243,
+  "fields": {
+   "doctor_name": {
+    "text": "Zahra Lestari",
+    "bbox": [
+     58,
+     120,
+     506,
+     158
+    ],
+    "raw": "dr. Zahra Lestari, Sp.PD",
+    "label": "",
+    "line_bbox": [
+     58,
+     120,
+     506,
+     158
+    ]
+   },
+   "sip": {
+    "text": "927/7508/DPMPTSP/2026",
+    "bbox": [
+     142,
+     189,
+     617,
+     228
+    ],
+    "raw": "927/7508/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     58,
+     189,
+     617,
+     228
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-04-02",
+    "bbox": [
+     559,
+     274,
+     947,
+     315
+    ],
+    "raw": "Jakarta, 2 April 2026",
+    "label": "",
+    "line_bbox": [
+     559,
+     274,
+     947,
+     315
+    ]
+   },
+   "patient_name": {
+    "text": "Wulan Firmansyah",
+    "bbox": [
+     117,
+     429,
+     461,
+     471
+    ],
+    "raw": "Wulan Firmansyah",
+    "label": "Pt. ",
+    "line_bbox": [
+     57,
+     429,
+     461,
+     471
+    ]
+   },
+   "patient_age": {
+    "text": "70",
+    "bbox": [
+     180,
+     503,
+     339,
+     536
+    ],
+    "raw": "70 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     62,
+     501,
+     339,
+     536
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     147,
+     574,
+     275,
+     608
+    ],
+    "raw": "Wanita",
+    "label": "Sex: ",
+    "line_bbox": [
+     59,
+     571,
+     275,
+     608
+    ]
+   },
+   "signature": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": false,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "signature",
+  "image_path": "data/synthetic/clean/SYN_036.png"
+ },
+ {
+  "document_id": "SYN_037",
+  "writer_id": "SYN01",
+  "source": "synthetic_digital",
+  "paper_brightness": 241,
+  "fields": {
+   "doctor_name": {
+    "text": "Putri Hakim",
+    "bbox": [
+     331,
+     119,
+     567,
+     157
+    ],
+    "raw": "dr. Putri Hakim",
+    "label": "",
+    "line_bbox": [
+     330,
+     119,
+     567,
+     157
+    ]
+   },
+   "sip": {
+    "text": "964/9486/DPMPTSP/2025",
+    "bbox": [
+     418,
+     187,
+     844,
+     225
+    ],
+    "raw": "964/9486/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     330,
+     187,
+     844,
+     225
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-08-28",
+    "bbox": [
+     540,
+     365,
+     950,
+     406
+    ],
+    "raw": "Jakarta, 28 Agustus 2025",
+    "label": "",
+    "line_bbox": [
+     538,
+     365,
+     950,
+     406
+    ]
+   },
+   "patient_name": {
+    "text": "Wulan Utami",
+    "bbox": [
+     171,
+     460,
+     368,
+     498
+    ],
+    "raw": "Wulan Utami",
+    "label": "Pt. ",
+    "line_bbox": [
+     120,
+     460,
+     368,
+     498
+    ]
+   },
+   "patient_age": {
+    "text": "31",
+    "bbox": [
+     121,
+     526,
+     200,
+     564
+    ],
+    "raw": "31 th",
+    "label": "",
+    "line_bbox": [
+     120,
+     526,
+     200,
+     564
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     199,
+     594,
+     260,
+     627
+    ],
+    "raw": "Pria",
+    "label": "Sex: ",
+    "line_bbox": [
+     121,
+     594,
+     260,
+     629
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     547,
+     1219,
+     793,
+     1309
+    ],
+    "raw": "",
+    "line_bbox": [
+     547,
+     1219,
+     793,
+     1309
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_037.png"
+ },
+ {
+  "document_id": "SYN_038",
+  "writer_id": "SYN02",
+  "source": "synthetic_digital",
+  "paper_brightness": 238,
+  "fields": {
+   "doctor_name": {
+    "text": "Sari Saputra",
+    "bbox": [
+     471,
+     120,
+     947,
+     161
+    ],
+    "raw": "dr. Sari Saputra, Sp.JP",
+    "label": "",
+    "line_bbox": [
+     471,
+     120,
+     947,
+     161
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-05-24",
+    "bbox": [
+     499,
+     359,
+     946,
+     405
+    ],
+    "raw": "Jakarta, 24 Mei 2026",
+    "label": "",
+    "line_bbox": [
+     499,
+     359,
+     946,
+     405
+    ]
+   },
+   "patient_name": {
+    "text": "Kirana Hakim",
+    "bbox": [
+     202,
+     557,
+     491,
+     601
+    ],
+    "raw": "Kirana Hakim",
+    "label": "Nama: ",
+    "line_bbox": [
+     58,
+     557,
+     491,
+     601
+    ]
+   },
+   "patient_age": {
+    "text": "18",
+    "bbox": [
+     190,
+     632,
+     372,
+     672
+    ],
+    "raw": "18 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     62,
+     632,
+     372,
+     672
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     152,
+     708,
+     178,
+     741
+    ],
+    "raw": "L",
+    "label": "Sex: ",
+    "line_bbox": [
+     58,
+     708,
+     178,
+     744
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     76,
+     1052,
+     309,
+     1176
+    ],
+    "raw": "",
+    "line_bbox": [
+     76,
+     1052,
+     309,
+     1176
+    ]
+   },
+   "sip": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": false,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "sip",
+  "image_path": "data/synthetic/clean/SYN_038.png"
+ },
+ {
+  "document_id": "SYN_039",
+  "writer_id": "SYN03",
+  "source": "synthetic_digital",
+  "paper_brightness": 240,
+  "fields": {
+   "doctor_name": {
+    "text": "Budi Kusuma",
+    "bbox": [
+     685,
+     137,
+     946,
+     176
+    ],
+    "raw": "dr. Budi Kusuma",
+    "label": "Dokter: ",
+    "line_bbox": [
+     560,
+     137,
+     946,
+     178
+    ]
+   },
+   "sip": {
+    "text": "458/7666/DPMPTSP/2025",
+    "bbox": [
+     546,
+     203,
+     950,
+     240
+    ],
+    "raw": "458/7666/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     466,
+     203,
+     950,
+     240
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-06-11",
+    "bbox": [
+     52,
+     1299,
+     390,
+     1340
+    ],
+    "raw": "Jakarta, 11 Juni 2025",
+    "label": "",
+    "line_bbox": [
+     52,
+     1299,
+     390,
+     1340
+    ]
+   },
+   "patient_name": {
+    "text": "Tono Kusuma",
+    "bbox": [
+     231,
+     424,
+     446,
+     455
+    ],
+    "raw": "Tono Kusuma",
+    "label": "Nama: ",
+    "line_bbox": [
+     120,
+     422,
+     446,
+     457
+    ]
+   },
+   "patient_age": {
+    "text": "67",
+    "bbox": [
+     120,
+     484,
+     202,
+     516
+    ],
+    "raw": "67 th",
+    "label": "",
+    "line_bbox": [
+     120,
+     484,
+     202,
+     516
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     348,
+     547,
+     481,
+     583
+    ],
+    "raw": "Laki-laki",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     114,
+     546,
+     481,
+     585
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     552,
+     1156,
+     816,
+     1276
+    ],
+    "raw": "",
+    "line_bbox": [
+     552,
+     1156,
+     816,
+     1276
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_039.png"
+ },
+ {
+  "document_id": "SYN_040",
+  "writer_id": "SYN04",
+  "source": "synthetic_digital",
+  "paper_brightness": 250,
+  "fields": {
+   "doctor_name": {
+    "text": "Dewi Rahman",
+    "bbox": [
+     645,
+     97,
+     949,
+     129
+    ],
+    "raw": "dr. Dewi Rahman, Sp.A",
+    "label": "Dokter: ",
+    "line_bbox": [
+     537,
+     97,
+     949,
+     129
+    ]
+   },
+   "sip": {
+    "text": "892/3385/DPMPTSP/2025",
+    "bbox": [
+     600,
+     156,
+     946,
+     183
+    ],
+    "raw": "892/3385/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     539,
+     156,
+     946,
+     183
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-03-17",
+    "bbox": [
+     619,
+     364,
+     765,
+     393
+    ],
+    "raw": "17/03/2025",
+    "label": "",
+    "line_bbox": [
+     619,
+     364,
+     765,
+     393
+    ]
+   },
+   "patient_name": {
+    "text": "Sari Permata",
+    "bbox": [
+     161,
+     531,
+     335,
+     559
+    ],
+    "raw": "Sari Permata",
+    "label": "Pt. ",
+    "line_bbox": [
+     117,
+     531,
+     335,
+     560
+    ]
+   },
+   "patient_age": {
+    "text": "50",
+    "bbox": [
+     118,
+     592,
+     184,
+     617
+    ],
+    "raw": "50 th",
+    "label": "",
+    "line_bbox": [
+     118,
+     592,
+     184,
+     617
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     184,
+     650,
+     275,
+     677
+    ],
+    "raw": "Wanita",
+    "label": "Sex: ",
+    "line_bbox": [
+     118,
+     650,
+     275,
+     677
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     82,
+     1125,
+     339,
+     1244
+    ],
+    "raw": "",
+    "line_bbox": [
+     82,
+     1125,
+     339,
+     1244
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_040.png"
+ },
+ {
+  "document_id": "SYN_041",
+  "writer_id": "SYN05",
+  "source": "synthetic_digital",
+  "paper_brightness": 240,
+  "fields": {
+   "doctor_name": {
+    "text": "Adi Kusuma",
+    "bbox": [
+     60,
+     70,
+     237,
+     102
+    ],
+    "raw": "dr. Adi Kusuma",
+    "label": "",
+    "line_bbox": [
+     60,
+     70,
+     237,
+     102
+    ]
+   },
+   "sip": {
+    "text": "456/1844/DPMPTSP/2026",
+    "bbox": [
+     124,
+     128,
+     431,
+     165
+    ],
+    "raw": "456/1844/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     59,
+     125,
+     431,
+     169
+    ]
+   },
+   "patient_name": {
+    "text": "Lestari Santoso",
+    "bbox": [
+     156,
+     524,
+     337,
+     560
+    ],
+    "raw": "Lestari Santoso",
+    "label": "Pasien: ",
+    "line_bbox": [
+     59,
+     524,
+     337,
+     563
+    ]
+   },
+   "patient_age": {
+    "text": "68",
+    "bbox": [
+     127,
+     592,
+     161,
+     619
+    ],
+    "raw": "68",
+    "label": "Usia: ",
+    "line_bbox": [
+     61,
+     591,
+     161,
+     623
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     237,
+     647,
+     315,
+     687
+    ],
+    "raw": "Wanita",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     57,
+     647,
+     315,
+     687
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     69,
+     1129,
+     354,
+     1256
+    ],
+    "raw": "",
+    "line_bbox": [
+     69,
+     1129,
+     354,
+     1256
+    ]
+   },
+   "prescription_date": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": false,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "prescription_date",
+  "image_path": "data/synthetic/clean/SYN_041.png"
+ },
+ {
+  "document_id": "SYN_042",
+  "writer_id": "SYN06",
+  "source": "synthetic_digital",
+  "paper_brightness": 244,
+  "fields": {
+   "doctor_name": {
+    "text": "Joko Santoso",
+    "bbox": [
+     527,
+     116,
+     947,
+     161
+    ],
+    "raw": "dr. Joko Santoso, Sp.KK",
+    "label": "Dokter: ",
+    "line_bbox": [
+     388,
+     116,
+     947,
+     161
+    ]
+   },
+   "sip": {
+    "text": "703/5381/DPMPTSP/2025",
+    "bbox": [
+     476,
+     187,
+     947,
+     240
+    ],
+    "raw": "703/5381/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     385,
+     187,
+     947,
+     240
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-03-15",
+    "bbox": [
+     600,
+     275,
+     814,
+     321
+    ],
+    "raw": "15/03/2025",
+    "label": "",
+    "line_bbox": [
+     600,
+     275,
+     814,
+     321
+    ]
+   },
+   "patient_name": {
+    "text": "Yuda Rahman",
+    "bbox": [
+     234,
+     400,
+     461,
+     455
+    ],
+    "raw": "Yuda Rahman",
+    "label": "Nama: ",
+    "line_bbox": [
+     121,
+     400,
+     461,
+     455
+    ]
+   },
+   "patient_age": {
+    "text": "17",
+    "bbox": [
+     224,
+     480,
+     370,
+     529
+    ],
+    "raw": "17 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     121,
+     480,
+     370,
+     529
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     205,
+     556,
+     352,
+     599
+    ],
+    "raw": "Laki-laki",
+    "label": "Sex: ",
+    "line_bbox": [
+     121,
+     556,
+     352,
+     600
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     76,
+     1148,
+     358,
+     1242
+    ],
+    "raw": "",
+    "line_bbox": [
+     76,
+     1148,
+     358,
+     1242
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_042.png"
+ },
+ {
+  "document_id": "SYN_043",
+  "writer_id": "SYN07",
+  "source": "synthetic_digital",
+  "paper_brightness": 248,
+  "fields": {
+   "doctor_name": {
+    "text": "Hana Lestari",
+    "bbox": [
+     184,
+     110,
+     565,
+     141
+    ],
+    "raw": "dr. Hana Lestari, Sp.OG",
+    "label": "Dokter: ",
+    "line_bbox": [
+     58,
+     107,
+     565,
+     141
+    ]
+   },
+   "sip": {
+    "text": "801/2088/DPMPTSP/2026",
+    "bbox": [
+     131,
+     169,
+     539,
+     202
+    ],
+    "raw": "801/2088/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     58,
+     169,
+     539,
+     202
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-03-08",
+    "bbox": [
+     621,
+     363,
+     830,
+     395
+    ],
+    "raw": "Tgl. 8-3-2026",
+    "label": "",
+    "line_bbox": [
+     620,
+     363,
+     830,
+     395
+    ]
+   },
+   "patient_name": {
+    "text": "Putri Kusuma",
+    "bbox": [
+     179,
+     442,
+     394,
+     473
+    ],
+    "raw": "Putri Kusuma",
+    "label": "Pasien: ",
+    "line_bbox": [
+     57,
+     442,
+     394,
+     473
+    ]
+   },
+   "patient_age": {
+    "text": "18",
+    "bbox": [
+     162,
+     503,
+     300,
+     536
+    ],
+    "raw": "18 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     61,
+     503,
+     300,
+     536
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     288,
+     562,
+     352,
+     592
+    ],
+    "raw": "Pria",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     52,
+     561,
+     352,
+     597
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     65,
+     1208,
+     359,
+     1321
+    ],
+    "raw": "",
+    "line_bbox": [
+     65,
+     1208,
+     359,
+     1321
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_043.png"
+ },
+ {
+  "document_id": "SYN_044",
+  "writer_id": "SYN08",
+  "source": "synthetic_digital",
+  "paper_brightness": 239,
+  "fields": {
+   "doctor_name": {
+    "text": "Zahra Wijaya",
+    "bbox": [
+     559,
+     121,
+     831,
+     165
+    ],
+    "raw": "dr. Zahra Wijaya",
+    "label": "",
+    "line_bbox": [
+     559,
+     121,
+     831,
+     165
+    ]
+   },
+   "sip": {
+    "text": "484/9484/DPMPTSP/2025",
+    "bbox": [
+     528,
+     186,
+     945,
+     226
+    ],
+    "raw": "484/9484/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     459,
+     186,
+     945,
+     227
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-03-05",
+    "bbox": [
+     51,
+     1293,
+     415,
+     1337
+    ],
+    "raw": "Jakarta, 5 Maret 2025",
+    "label": "",
+    "line_bbox": [
+     51,
+     1293,
+     415,
+     1337
+    ]
+   },
+   "patient_name": {
+    "text": "Maya Hakim",
+    "bbox": [
+     186,
+     430,
+     388,
+     470
+    ],
+    "raw": "Maya Hakim",
+    "label": "Pasien: ",
+    "line_bbox": [
+     59,
+     430,
+     388,
+     470
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     108,
+     559,
+     171,
+     597
+    ],
+    "raw": "Pria",
+    "label": "JK: ",
+    "line_bbox": [
+     53,
+     559,
+     171,
+     597
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     565,
+     1194,
+     751,
+     1269
+    ],
+    "raw": "",
+    "line_bbox": [
+     565,
+     1194,
+     751,
+     1269
+    ]
+   },
+   "patient_age": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": false,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "patient_age",
+  "image_path": "data/synthetic/clean/SYN_044.png"
+ },
+ {
+  "document_id": "SYN_045",
+  "writer_id": "SYN09",
+  "source": "synthetic_digital",
+  "paper_brightness": 249,
+  "fields": {
+   "doctor_name": {
+    "text": "Gita Wijaya",
+    "bbox": [
+     59,
+     100,
+     309,
+     143
+    ],
+    "raw": "dr. Gita Wijaya",
+    "label": "",
+    "line_bbox": [
+     59,
+     100,
+     309,
+     143
+    ]
+   },
+   "sip": {
+    "text": "891/7457/DPMPTSP/2025",
+    "bbox": [
+     137,
+     174,
+     570,
+     211
+    ],
+    "raw": "891/7457/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     59,
+     174,
+     570,
+     213
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-09-19",
+    "bbox": [
+     619,
+     362,
+     800,
+     399
+    ],
+    "raw": "19/09/2025",
+    "label": "",
+    "line_bbox": [
+     619,
+     362,
+     800,
+     399
+    ]
+   },
+   "patient_name": {
+    "text": "Tono Pratama",
+    "bbox": [
+     112,
+     540,
+     343,
+     572
+    ],
+    "raw": "Tono Pratama",
+    "label": "Pt. ",
+    "line_bbox": [
+     58,
+     539,
+     343,
+     572
+    ]
+   },
+   "patient_age": {
+    "text": "2",
+    "bbox": [
+     154,
+     615,
+     173,
+     644
+    ],
+    "raw": "2",
+    "label": "Usia: ",
+    "line_bbox": [
+     62,
+     611,
+     173,
+     644
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     138,
+     686,
+     251,
+     718
+    ],
+    "raw": "Wanita",
+    "label": "Sex: ",
+    "line_bbox": [
+     59,
+     686,
+     251,
+     719
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     572,
+     1160,
+     795,
+     1308
+    ],
+    "raw": "",
+    "line_bbox": [
+     572,
+     1160,
+     795,
+     1308
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_045.png"
+ },
+ {
+  "document_id": "SYN_046",
+  "writer_id": "SYN10",
+  "source": "synthetic_digital",
+  "paper_brightness": 245,
+  "fields": {
+   "doctor_name": {
+    "text": "Budi Wijaya",
+    "bbox": [
+     652,
+     105,
+     827,
+     145
+    ],
+    "raw": "dr. Budi Wijaya",
+    "label": "Dokter: ",
+    "line_bbox": [
+     559,
+     103,
+     827,
+     145
+    ]
+   },
+   "sip": {
+    "text": "597/8611/DPMPTSP/2026",
+    "bbox": [
+     625,
+     159,
+     934,
+     199
+    ],
+    "raw": "597/8611/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     560,
+     159,
+     934,
+     199
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-08-16",
+    "bbox": [
+     619,
+     354,
+     789,
+     392
+    ],
+    "raw": "Tgl. 16-8-2026",
+    "label": "",
+    "line_bbox": [
+     619,
+     354,
+     789,
+     392
+    ]
+   },
+   "patient_name": {
+    "text": "Citra Utami",
+    "bbox": [
+     203,
+     468,
+     334,
+     501
+    ],
+    "raw": "Citra Utami",
+    "label": "Nama: ",
+    "line_bbox": [
+     119,
+     468,
+     334,
+     502
+    ]
+   },
+   "patient_age": {
+    "text": "8",
+    "bbox": [
+     192,
+     526,
+     279,
+     562
+    ],
+    "raw": "8 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     120,
+     522,
+     279,
+     562
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     180,
+     590,
+     198,
+     613
+    ],
+    "raw": "P",
+    "label": "Sex: ",
+    "line_bbox": [
+     120,
+     579,
+     198,
+     614
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     79,
+     1211,
+     307,
+     1313
+    ],
+    "raw": "",
+    "line_bbox": [
+     79,
+     1211,
+     307,
+     1313
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_046.png"
+ },
+ {
+  "document_id": "SYN_047",
+  "writer_id": "SYN11",
+  "source": "synthetic_digital",
+  "paper_brightness": 249,
+  "fields": {
+   "doctor_name": {
+    "text": "Kirana Rahman",
+    "bbox": [
+     486,
+     157,
+     943,
+     201
+    ],
+    "raw": "dr. Kirana Rahman, Sp.KK",
+    "label": "Dokter: ",
+    "line_bbox": [
+     338,
+     157,
+     943,
+     201
+    ]
+   },
+   "sip": {
+    "text": "967/4783/DPMPTSP/2026",
+    "bbox": [
+     443,
+     229,
+     945,
+     271
+    ],
+    "raw": "967/4783/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     354,
+     229,
+     945,
+     271
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-08-13",
+    "bbox": [
+     472,
+     368,
+     947,
+     412
+    ],
+    "raw": "Jakarta, 13 Agustus 2026",
+    "label": "",
+    "line_bbox": [
+     472,
+     368,
+     947,
+     412
+    ]
+   },
+   "patient_name": {
+    "text": "Indra Rahman",
+    "bbox": [
+     240,
+     519,
+     495,
+     558
+    ],
+    "raw": "Indra Rahman",
+    "label": "Nama: ",
+    "line_bbox": [
+     120,
+     519,
+     495,
+     558
+    ]
+   },
+   "patient_age": {
+    "text": "53",
+    "bbox": [
+     120,
+     590,
+     219,
+     627
+    ],
+    "raw": "53 th",
+    "label": "",
+    "line_bbox": [
+     120,
+     590,
+     219,
+     627
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     384,
+     663,
+     538,
+     702
+    ],
+    "raw": "Laki-laki",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     122,
+     663,
+     538,
+     702
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     94,
+     1152,
+     271,
+     1225
+    ],
+    "raw": "",
+    "line_bbox": [
+     94,
+     1152,
+     271,
+     1225
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_047.png"
+ },
+ {
+  "document_id": "SYN_048",
+  "writer_id": "SYN12",
+  "source": "synthetic_digital",
+  "paper_brightness": 241,
+  "fields": {
+   "doctor_name": {
+    "text": "Yuda Utami",
+    "bbox": [
+     665,
+     126,
+     944,
+     163
+    ],
+    "raw": "dr. Yuda Utami",
+    "label": "Dokter: ",
+    "line_bbox": [
+     519,
+     126,
+     944,
+     163
+    ]
+   },
+   "sip": {
+    "text": "763/6293/DPMPTSP/2026",
+    "bbox": [
+     470,
+     195,
+     943,
+     235
+    ],
+    "raw": "763/6293/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     386,
+     195,
+     943,
+     235
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-12-06",
+    "bbox": [
+     60,
+     1302,
+     270,
+     1341
+    ],
+    "raw": "06/12/2026",
+    "label": "",
+    "line_bbox": [
+     60,
+     1302,
+     270,
+     1341
+    ]
+   },
+   "patient_name": {
+    "text": "Fajar Kusuma",
+    "bbox": [
+     245,
+     424,
+     501,
+     465
+    ],
+    "raw": "Fajar Kusuma",
+    "label": "Nama: ",
+    "line_bbox": [
+     117,
+     423,
+     501,
+     465
+    ]
+   },
+   "patient_age": {
+    "text": "78",
+    "bbox": [
+     240,
+     493,
+     399,
+     526
+    ],
+    "raw": "78 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     121,
+     493,
+     399,
+     526
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     383,
+     562,
+     410,
+     592
+    ],
+    "raw": "P",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     112,
+     560,
+     410,
+     600
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     68,
+     1066,
+     315,
+     1195
+    ],
+    "raw": "",
+    "line_bbox": [
+     68,
+     1066,
+     315,
+     1195
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_048.png"
+ },
+ {
+  "document_id": "SYN_049",
+  "writer_id": "SYN01",
+  "source": "synthetic_digital",
+  "paper_brightness": 250,
+  "fields": {
+   "doctor_name": {
+    "text": "Nanda Lestari",
+    "bbox": [
+     560,
+     121,
+     944,
+     166
+    ],
+    "raw": "dr. Nanda Lestari, Sp.PD",
+    "label": "",
+    "line_bbox": [
+     560,
+     121,
+     944,
+     166
+    ]
+   },
+   "sip": {
+    "text": "478/2038/DPMPTSP/2025",
+    "bbox": [
+     520,
+     188,
+     948,
+     226
+    ],
+    "raw": "478/2038/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     436,
+     188,
+     948,
+     229
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-02-08",
+    "bbox": [
+     623,
+     364,
+     839,
+     414
+    ],
+    "raw": "Tgl. 8-2-2025",
+    "label": "",
+    "line_bbox": [
+     620,
+     364,
+     839,
+     414
+    ]
+   },
+   "patient_name": {
+    "text": "Fajar Lestari",
+    "bbox": [
+     227,
+     565,
+     429,
+     609
+    ],
+    "raw": "Fajar Lestari",
+    "label": "Nama: ",
+    "line_bbox": [
+     120,
+     565,
+     429,
+     609
+    ]
+   },
+   "patient_age": {
+    "text": "76",
+    "bbox": [
+     216,
+     629,
+     353,
+     668
+    ],
+    "raw": "76 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     121,
+     629,
+     353,
+     668
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     180,
+     702,
+     346,
+     744
+    ],
+    "raw": "Perempuan",
+    "label": "JK: ",
+    "line_bbox": [
+     120,
+     694,
+     346,
+     744
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     560,
+     1163,
+     772,
+     1259
+    ],
+    "raw": "",
+    "line_bbox": [
+     560,
+     1163,
+     772,
+     1259
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_049.png"
+ },
+ {
+  "document_id": "SYN_050",
+  "writer_id": "SYN02",
+  "source": "synthetic_digital",
+  "paper_brightness": 246,
+  "fields": {
+   "doctor_name": {
+    "text": "Yuda Permata",
+    "bbox": [
+     59,
+     93,
+     423,
+     132
+    ],
+    "raw": "dr. Yuda Permata",
+    "label": "",
+    "line_bbox": [
+     59,
+     93,
+     423,
+     132
+    ]
+   },
+   "sip": {
+    "text": "623/4786/DPMPTSP/2026",
+    "bbox": [
+     168,
+     164,
+     710,
+     205
+    ],
+    "raw": "623/4786/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     60,
+     164,
+     710,
+     205
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-04-17",
+    "bbox": [
+     477,
+     269,
+     945,
+     317
+    ],
+    "raw": "Jakarta, 17 April 2026",
+    "label": "",
+    "line_bbox": [
+     477,
+     269,
+     945,
+     317
+    ]
+   },
+   "patient_name": {
+    "text": "Adi Lestari",
+    "bbox": [
+     179,
+     423,
+     411,
+     468
+    ],
+    "raw": "Adi Lestari",
+    "label": "Pt. ",
+    "line_bbox": [
+     117,
+     423,
+     411,
+     468
+    ]
+   },
+   "patient_age": {
+    "text": "18",
+    "bbox": [
+     252,
+     500,
+     434,
+     537
+    ],
+    "raw": "18 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     121,
+     500,
+     434,
+     537
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     213,
+     574,
+     298,
+     606
+    ],
+    "raw": "Pria",
+    "label": "Sex: ",
+    "line_bbox": [
+     119,
+     574,
+     298,
+     610
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     558,
+     1083,
+     856,
+     1194
+    ],
+    "raw": "",
+    "line_bbox": [
+     558,
+     1083,
+     856,
+     1194
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_050.png"
+ },
+ {
+  "document_id": "SYN_051",
+  "writer_id": "SYN03",
+  "source": "synthetic_digital",
+  "paper_brightness": 239,
+  "fields": {
+   "doctor_name": {
+    "text": "Maya Kusuma",
+    "bbox": [
+     671,
+     132,
+     947,
+     172
+    ],
+    "raw": "dr. Maya Kusuma",
+    "label": "Dokter: ",
+    "line_bbox": [
+     544,
+     132,
+     947,
+     172
+    ]
+   },
+   "sip": {
+    "text": "821/8674/DPMPTSP/2025",
+    "bbox": [
+     542,
+     195,
+     945,
+     232
+    ],
+    "raw": "821/8674/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     477,
+     195,
+     945,
+     232
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-01-16",
+    "bbox": [
+     53,
+     1301,
+     443,
+     1341
+    ],
+    "raw": "Jakarta, 16 Januari 2025",
+    "label": "",
+    "line_bbox": [
+     53,
+     1301,
+     443,
+     1341
+    ]
+   },
+   "patient_name": {
+    "text": "Tono Lestari",
+    "bbox": [
+     173,
+     425,
+     368,
+     457
+    ],
+    "raw": "Tono Lestari",
+    "label": "Nama: ",
+    "line_bbox": [
+     59,
+     425,
+     368,
+     457
+    ]
+   },
+   "patient_age": {
+    "text": "29",
+    "bbox": [
+     59,
+     486,
+     142,
+     521
+    ],
+    "raw": "29 th",
+    "label": "",
+    "line_bbox": [
+     59,
+     486,
+     142,
+     521
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     106,
+     550,
+     288,
+     587
+    ],
+    "raw": "Perempuan",
+    "label": "JK: ",
+    "line_bbox": [
+     53,
+     547,
+     288,
+     587
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     561,
+     1167,
+     851,
+     1304
+    ],
+    "raw": "",
+    "line_bbox": [
+     561,
+     1167,
+     851,
+     1304
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_051.png"
+ },
+ {
+  "document_id": "SYN_052",
+  "writer_id": "SYN04",
+  "source": "synthetic_digital",
+  "paper_brightness": 242,
+  "fields": {
+   "doctor_name": {
+    "text": "Yuda Permata",
+    "bbox": [
+     329,
+     86,
+     557,
+     112
+    ],
+    "raw": "dr. Yuda Permata",
+    "label": "",
+    "line_bbox": [
+     329,
+     86,
+     557,
+     112
+    ]
+   },
+   "sip": {
+    "text": "914/4193/DPMPTSP/2025",
+    "bbox": [
+     390,
+     143,
+     734,
+     170
+    ],
+    "raw": "914/4193/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     329,
+     143,
+     734,
+     170
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-03-27",
+    "bbox": [
+     600,
+     204,
+     792,
+     235
+    ],
+    "raw": "Tgl. 27-3-2025",
+    "label": "",
+    "line_bbox": [
+     600,
+     204,
+     792,
+     235
+    ]
+   },
+   "patient_name": {
+    "text": "Fajar Utami",
+    "bbox": [
+     102,
+     441,
+     264,
+     472
+    ],
+    "raw": "Fajar Utami",
+    "label": "Pt. ",
+    "line_bbox": [
+     58,
+     441,
+     264,
+     472
+    ]
+   },
+   "patient_age": {
+    "text": "54",
+    "bbox": [
+     138,
+     499,
+     170,
+     523
+    ],
+    "raw": "54",
+    "label": "Usia: ",
+    "line_bbox": [
+     58,
+     499,
+     170,
+     526
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     112,
+     559,
+     169,
+     583
+    ],
+    "raw": "Pria",
+    "label": "JK: ",
+    "line_bbox": [
+     59,
+     558,
+     169,
+     583
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     74,
+     1177,
+     391,
+     1266
+    ],
+    "raw": "",
+    "line_bbox": [
+     74,
+     1177,
+     391,
+     1266
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_052.png"
+ },
+ {
+  "document_id": "SYN_053",
+  "writer_id": "SYN05",
+  "source": "synthetic_digital",
+  "paper_brightness": 247,
+  "fields": {
+   "doctor_name": {
+    "text": "Maya Santoso",
+    "bbox": [
+     329,
+     77,
+     623,
+     116
+    ],
+    "raw": "dr. Maya Santoso, Sp.KK",
+    "label": "",
+    "line_bbox": [
+     329,
+     77,
+     623,
+     116
+    ]
+   },
+   "sip": {
+    "text": "799/6181/DPMPTSP/2025",
+    "bbox": [
+     396,
+     132,
+     702,
+     170
+    ],
+    "raw": "799/6181/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     329,
+     132,
+     702,
+     170
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-07-26",
+    "bbox": [
+     598,
+     196,
+     730,
+     231
+    ],
+    "raw": "26/07/2025",
+    "label": "",
+    "line_bbox": [
+     598,
+     196,
+     730,
+     231
+    ]
+   },
+   "patient_name": {
+    "text": "Wulan Nugroho",
+    "bbox": [
+     216,
+     510,
+     397,
+     549
+    ],
+    "raw": "Wulan Nugroho",
+    "label": "Pasien: ",
+    "line_bbox": [
+     119,
+     510,
+     397,
+     549
+    ]
+   },
+   "patient_age": {
+    "text": "63",
+    "bbox": [
+     118,
+     573,
+     177,
+     605
+    ],
+    "raw": "63 th",
+    "label": "",
+    "line_bbox": [
+     118,
+     573,
+     177,
+     605
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     557,
+     1092,
+     837,
+     1221
+    ],
+    "raw": "",
+    "line_bbox": [
+     557,
+     1092,
+     837,
+     1221
+    ]
+   },
+   "patient_gender": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": false
+  },
+  "complete": false,
+  "missing_field": "patient_gender",
+  "image_path": "data/synthetic/clean/SYN_053.png"
+ },
+ {
+  "document_id": "SYN_054",
+  "writer_id": "SYN06",
+  "source": "synthetic_digital",
+  "paper_brightness": 248,
+  "fields": {
+   "doctor_name": {
+    "text": "Joko Santoso",
+    "bbox": [
+     201,
+     146,
+     496,
+     186
+    ],
+    "raw": "dr. Joko Santoso",
+    "label": "Dokter: ",
+    "line_bbox": [
+     61,
+     142,
+     496,
+     186
+    ]
+   },
+   "sip": {
+    "text": "550/1821/DPMPTSP/2026",
+    "bbox": [
+     143,
+     211,
+     606,
+     264
+    ],
+    "raw": "550/1821/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     60,
+     211,
+     606,
+     264
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-06-11",
+    "bbox": [
+     600,
+     134,
+     852,
+     184
+    ],
+    "raw": "Tgl. 11-6-2026",
+    "label": "",
+    "line_bbox": [
+     600,
+     134,
+     852,
+     184
+    ]
+   },
+   "patient_name": {
+    "text": "Tono Utami",
+    "bbox": [
+     236,
+     454,
+     432,
+     493
+    ],
+    "raw": "Tono Utami",
+    "label": "Nama: ",
+    "line_bbox": [
+     120,
+     454,
+     432,
+     495
+    ]
+   },
+   "patient_age": {
+    "text": "70",
+    "bbox": [
+     223,
+     531,
+     376,
+     565
+    ],
+    "raw": "70 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     121,
+     531,
+     376,
+     566
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     206,
+     603,
+     391,
+     644
+    ],
+    "raw": "Perempuan",
+    "label": "Sex: ",
+    "line_bbox": [
+     121,
+     603,
+     391,
+     644
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     76,
+     1119,
+     364,
+     1191
+    ],
+    "raw": "",
+    "line_bbox": [
+     76,
+     1119,
+     364,
+     1191
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_054.png"
+ },
+ {
+  "document_id": "SYN_055",
+  "writer_id": "SYN07",
+  "source": "synthetic_digital",
+  "paper_brightness": 248,
+  "fields": {
+   "doctor_name": {
+    "text": "Indra Kusuma",
+    "bbox": [
+     455,
+     134,
+     730,
+     165
+    ],
+    "raw": "dr. Indra Kusuma",
+    "label": "Dokter: ",
+    "line_bbox": [
+     326,
+     133,
+     730,
+     165
+    ]
+   },
+   "sip": {
+    "text": "513/8603/DPMPTSP/2026",
+    "bbox": [
+     400,
+     190,
+     810,
+     223
+    ],
+    "raw": "513/8603/DPMPTSP/2026",
+    "label": "SIP: ",
+    "line_bbox": [
+     329,
+     189,
+     810,
+     224
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-06-23",
+    "bbox": [
+     59,
+     1303,
+     289,
+     1335
+    ],
+    "raw": "Tgl. 23-6-2026",
+    "label": "",
+    "line_bbox": [
+     59,
+     1303,
+     289,
+     1335
+    ]
+   },
+   "patient_name": {
+    "text": "Wulan Santoso",
+    "bbox": [
+     181,
+     507,
+     417,
+     538
+    ],
+    "raw": "Wulan Santoso",
+    "label": "Pasien: ",
+    "line_bbox": [
+     58,
+     507,
+     417,
+     539
+    ]
+   },
+   "patient_age": {
+    "text": "52",
+    "bbox": [
+     160,
+     567,
+     300,
+     599
+    ],
+    "raw": "52 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     60,
+     567,
+     300,
+     599
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     112,
+     628,
+     249,
+     658
+    ],
+    "raw": "Laki-laki",
+    "label": "JK: ",
+    "line_bbox": [
+     54,
+     628,
+     249,
+     666
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     556,
+     1064,
+     834,
+     1146
+    ],
+    "raw": "",
+    "line_bbox": [
+     556,
+     1064,
+     834,
+     1146
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_055.png"
+ },
+ {
+  "document_id": "SYN_056",
+  "writer_id": "SYN08",
+  "source": "synthetic_digital",
+  "paper_brightness": 244,
+  "fields": {
+   "doctor_name": {
+    "text": "Budi Wijaya",
+    "bbox": [
+     329,
+     102,
+     578,
+     144
+    ],
+    "raw": "dr. Budi Wijaya",
+    "label": "",
+    "line_bbox": [
+     329,
+     102,
+     578,
+     144
+    ]
+   },
+   "sip": {
+    "text": "759/9858/DPMPTSP/2025",
+    "bbox": [
+     397,
+     167,
+     814,
+     209
+    ],
+    "raw": "759/9858/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     329,
+     165,
+     814,
+     209
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-02-06",
+    "bbox": [
+     599,
+     264,
+     788,
+     299
+    ],
+    "raw": "06/02/2025",
+    "label": "",
+    "line_bbox": [
+     599,
+     264,
+     788,
+     299
+    ]
+   },
+   "patient_name": {
+    "text": "Adi Firmansyah",
+    "bbox": [
+     233,
+     490,
+     492,
+     536
+    ],
+    "raw": "Adi Firmansyah",
+    "label": "Nama: ",
+    "line_bbox": [
+     119,
+     490,
+     492,
+     536
+    ]
+   },
+   "patient_age": {
+    "text": "80",
+    "bbox": [
+     207,
+     558,
+     249,
+     589
+    ],
+    "raw": "80",
+    "label": "Usia: ",
+    "line_bbox": [
+     120,
+     555,
+     249,
+     595
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     92,
+     1173,
+     336,
+     1309
+    ],
+    "raw": "",
+    "line_bbox": [
+     92,
+     1173,
+     336,
+     1309
+    ]
+   },
+   "patient_gender": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": false
+  },
+  "complete": false,
+  "missing_field": "patient_gender",
+  "image_path": "data/synthetic/clean/SYN_056.png"
+ },
+ {
+  "document_id": "SYN_057",
+  "writer_id": "SYN09",
+  "source": "synthetic_digital",
+  "paper_brightness": 242,
+  "fields": {
+   "doctor_name": {
+    "text": "Yuda Nugroho",
+    "bbox": [
+     329,
+     92,
+     621,
+     128
+    ],
+    "raw": "dr. Yuda Nugroho",
+    "label": "",
+    "line_bbox": [
+     329,
+     92,
+     621,
+     128
+    ]
+   },
+   "sip": {
+    "text": "827/4848/DPMPTSP/2025",
+    "bbox": [
+     416,
+     164,
+     850,
+     205
+    ],
+    "raw": "827/4848/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     328,
+     162,
+     850,
+     205
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-11-02",
+    "bbox": [
+     519,
+     279,
+     948,
+     313
+    ],
+    "raw": "Jakarta, 2 November 2025",
+    "label": "",
+    "line_bbox": [
+     519,
+     279,
+     948,
+     313
+    ]
+   },
+   "patient_name": {
+    "text": "Fajar Permata",
+    "bbox": [
+     233,
+     468,
+     473,
+     509
+    ],
+    "raw": "Fajar Permata",
+    "label": "Nama: ",
+    "line_bbox": [
+     117,
+     461,
+     473,
+     509
+    ]
+   },
+   "patient_age": {
+    "text": "73",
+    "bbox": [
+     226,
+     540,
+     366,
+     572
+    ],
+    "raw": "73 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     121,
+     538,
+     366,
+     572
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     356,
+     623,
+     378,
+     650
+    ],
+    "raw": "L",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     119,
+     612,
+     378,
+     650
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     71,
+     1117,
+     285,
+     1242
+    ],
+    "raw": "",
+    "line_bbox": [
+     71,
+     1117,
+     285,
+     1242
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_057.png"
+ },
+ {
+  "document_id": "SYN_058",
+  "writer_id": "SYN10",
+  "source": "synthetic_digital",
+  "paper_brightness": 248,
+  "fields": {
+   "doctor_name": {
+    "text": "Tono Rahman",
+    "bbox": [
+     328,
+     101,
+     620,
+     143
+    ],
+    "raw": "dr. Tono Rahman, Sp.KK",
+    "label": "",
+    "line_bbox": [
+     328,
+     101,
+     620,
+     143
+    ]
+   },
+   "sip": {
+    "text": "837/1513/DPMPTSP/2026",
+    "bbox": [
+     394,
+     163,
+     701,
+     199
+    ],
+    "raw": "837/1513/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     329,
+     163,
+     701,
+     199
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-11-10",
+    "bbox": [
+     59,
+     1293,
+     245,
+     1329
+    ],
+    "raw": "Tgl. 10-11-2026",
+    "label": "",
+    "line_bbox": [
+     59,
+     1293,
+     245,
+     1329
+    ]
+   },
+   "patient_name": {
+    "text": "Sari Firmansyah",
+    "bbox": [
+     98,
+     448,
+     286,
+     486
+    ],
+    "raw": "Sari Firmansyah",
+    "label": "Pt. ",
+    "line_bbox": [
+     59,
+     448,
+     286,
+     486
+    ]
+   },
+   "patient_age": {
+    "text": "9",
+    "bbox": [
+     58,
+     510,
+     101,
+     536
+    ],
+    "raw": "9 th",
+    "label": "",
+    "line_bbox": [
+     58,
+     510,
+     101,
+     536
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     104,
+     573,
+     118,
+     598
+    ],
+    "raw": "L",
+    "label": "JK: ",
+    "line_bbox": [
+     58,
+     565,
+     118,
+     598
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     565,
+     1103,
+     787,
+     1190
+    ],
+    "raw": "",
+    "line_bbox": [
+     565,
+     1103,
+     787,
+     1190
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_058.png"
+ },
+ {
+  "document_id": "SYN_059",
+  "writer_id": "SYN11",
+  "source": "synthetic_digital",
+  "paper_brightness": 241,
+  "fields": {
+   "doctor_name": {
+    "text": "Maya Permata",
+    "bbox": [
+     209,
+     105,
+     528,
+     152
+    ],
+    "raw": "dr. Maya Permata",
+    "label": "Dokter: ",
+    "line_bbox": [
+     61,
+     104,
+     528,
+     152
+    ]
+   },
+   "sip": {
+    "text": "635/6252/DPMPTSP/2025",
+    "bbox": [
+     148,
+     177,
+     650,
+     216
+    ],
+    "raw": "635/6252/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     62,
+     177,
+     650,
+     216
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-04-26",
+    "bbox": [
+     521,
+     368,
+     946,
+     412
+    ],
+    "raw": "Jakarta, 26 April 2025",
+    "label": "",
+    "line_bbox": [
+     521,
+     368,
+     946,
+     412
+    ]
+   },
+   "patient_name": {
+    "text": "Sari Hakim",
+    "bbox": [
+     192,
+     557,
+     392,
+     594
+    ],
+    "raw": "Sari Hakim",
+    "label": "Pasien: ",
+    "line_bbox": [
+     59,
+     555,
+     392,
+     594
+    ]
+   },
+   "patient_age": {
+    "text": "43",
+    "bbox": [
+     59,
+     626,
+     160,
+     664
+    ],
+    "raw": "43 th",
+    "label": "",
+    "line_bbox": [
+     59,
+     626,
+     160,
+     664
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     127,
+     704,
+     322,
+     745
+    ],
+    "raw": "Perempuan",
+    "label": "JK: ",
+    "line_bbox": [
+     59,
+     697,
+     322,
+     745
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     546,
+     1123,
+     808,
+     1215
+    ],
+    "raw": "",
+    "line_bbox": [
+     546,
+     1123,
+     808,
+     1215
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_059.png"
+ },
+ {
+  "document_id": "SYN_060",
+  "writer_id": "SYN12",
+  "source": "synthetic_digital",
+  "paper_brightness": 244,
+  "fields": {
+   "doctor_name": {
+    "text": "Kirana Lestari",
+    "bbox": [
+     617,
+     86,
+     942,
+     122
+    ],
+    "raw": "dr. Kirana Lestari",
+    "label": "Dokter: ",
+    "line_bbox": [
+     472,
+     86,
+     942,
+     122
+    ]
+   },
+   "sip": {
+    "text": "562/6805/DPMPTSP/2025",
+    "bbox": [
+     468,
+     152,
+     943,
+     196
+    ],
+    "raw": "562/6805/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     383,
+     152,
+     943,
+     196
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-08-03",
+    "bbox": [
+     499,
+     273,
+     947,
+     315
+    ],
+    "raw": "Jakarta, 3 Agustus 2025",
+    "label": "",
+    "line_bbox": [
+     499,
+     273,
+     947,
+     315
+    ]
+   },
+   "patient_name": {
+    "text": "Hana Firmansyah",
+    "bbox": [
+     175,
+     548,
+     502,
+     593
+    ],
+    "raw": "Hana Firmansyah",
+    "label": "Pt. ",
+    "line_bbox": [
+     116,
+     548,
+     502,
+     593
+    ]
+   },
+   "patient_age": {
+    "text": "66",
+    "bbox": [
+     120,
+     617,
+     213,
+     652
+    ],
+    "raw": "66 th",
+    "label": "",
+    "line_bbox": [
+     120,
+     617,
+     213,
+     652
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     177,
+     692,
+     203,
+     721
+    ],
+    "raw": "L",
+    "label": "JK: ",
+    "line_bbox": [
+     112,
+     690,
+     203,
+     729
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     82,
+     1085,
+     293,
+     1198
+    ],
+    "raw": "",
+    "line_bbox": [
+     82,
+     1085,
+     293,
+     1198
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_060.png"
+ },
+ {
+  "document_id": "SYN_061",
+  "writer_id": "SYN01",
+  "source": "synthetic_digital",
+  "paper_brightness": 246,
+  "fields": {
+   "doctor_name": {
+    "text": "Budi Rahman",
+    "bbox": [
+     458,
+     124,
+     709,
+     162
+    ],
+    "raw": "dr. Budi Rahman",
+    "label": "Dokter: ",
+    "line_bbox": [
+     330,
+     124,
+     709,
+     162
+    ]
+   },
+   "sip": {
+    "text": "540/5967/DPMPTSP/2025",
+    "bbox": [
+     406,
+     191,
+     833,
+     229
+    ],
+    "raw": "540/5967/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     331,
+     191,
+     833,
+     229
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-04-01",
+    "bbox": [
+     613,
+     366,
+     950,
+     407
+    ],
+    "raw": "Jakarta, 1 April 2025",
+    "label": "",
+    "line_bbox": [
+     613,
+     366,
+     950,
+     407
+    ]
+   },
+   "patient_name": {
+    "text": "Joko Firmansyah",
+    "bbox": [
+     236,
+     461,
+     497,
+     506
+    ],
+    "raw": "Joko Firmansyah",
+    "label": "Pasien: ",
+    "line_bbox": [
+     120,
+     461,
+     497,
+     506
+    ]
+   },
+   "patient_age": {
+    "text": "29",
+    "bbox": [
+     205,
+     531,
+     245,
+     568
+    ],
+    "raw": "29",
+    "label": "Usia: ",
+    "line_bbox": [
+     120,
+     531,
+     245,
+     568
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     182,
+     595,
+     313,
+     630
+    ],
+    "raw": "Laki-laki",
+    "label": "JK: ",
+    "line_bbox": [
+     121,
+     595,
+     313,
+     630
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     551,
+     1081,
+     785,
+     1174
+    ],
+    "raw": "",
+    "line_bbox": [
+     551,
+     1081,
+     785,
+     1174
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_061.png"
+ },
+ {
+  "document_id": "SYN_062",
+  "writer_id": "SYN02",
+  "source": "synthetic_digital",
+  "paper_brightness": 242,
+  "fields": {
+   "doctor_name": {
+    "text": "Hana Pratama",
+    "bbox": [
+     492,
+     108,
+     864,
+     149
+    ],
+    "raw": "dr. Hana Pratama",
+    "label": "Dokter: ",
+    "line_bbox": [
+     327,
+     108,
+     864,
+     149
+    ]
+   },
+   "sip": {
+    "text": "528/4788/DPMPTSP/2025",
+    "bbox": [
+     396,
+     175,
+     937,
+     217
+    ],
+    "raw": "528/4788/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     306,
+     175,
+     937,
+     220
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-11-04",
+    "bbox": [
+     600,
+     272,
+     901,
+     319
+    ],
+    "raw": "Tgl. 4-11-2025",
+    "label": "",
+    "line_bbox": [
+     600,
+     272,
+     901,
+     319
+    ]
+   },
+   "patient_name": {
+    "text": "Sari Santoso",
+    "bbox": [
+     263,
+     480,
+     527,
+     516
+    ],
+    "raw": "Sari Santoso",
+    "label": "Nama: ",
+    "line_bbox": [
+     116,
+     477,
+     527,
+     516
+    ]
+   },
+   "patient_age": {
+    "text": "62",
+    "bbox": [
+     252,
+     547,
+     434,
+     585
+    ],
+    "raw": "62 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     122,
+     547,
+     434,
+     585
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     213,
+     620,
+     394,
+     660
+    ],
+    "raw": "Laki-laki",
+    "label": "Sex: ",
+    "line_bbox": [
+     119,
+     620,
+     394,
+     660
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     567,
+     1054,
+     852,
+     1154
+    ],
+    "raw": "",
+    "line_bbox": [
+     567,
+     1054,
+     852,
+     1154
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_062.png"
+ },
+ {
+  "document_id": "SYN_063",
+  "writer_id": "SYN03",
+  "source": "synthetic_digital",
+  "paper_brightness": 241,
+  "fields": {
+   "doctor_name": {
+    "text": "Indra Permata",
+    "bbox": [
+     59,
+     123,
+     337,
+     157
+    ],
+    "raw": "dr. Indra Permata",
+    "label": "",
+    "line_bbox": [
+     59,
+     123,
+     337,
+     157
+    ]
+   },
+   "sip": {
+    "text": "567/1739/DPMPTSP/2026",
+    "bbox": [
+     123,
+     182,
+     528,
+     219
+    ],
+    "raw": "567/1739/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     58,
+     182,
+     528,
+     219
+    ]
+   },
+   "patient_name": {
+    "text": "Adi Santoso",
+    "bbox": [
+     165,
+     527,
+     357,
+     559
+    ],
+    "raw": "Adi Santoso",
+    "label": "Pt. ",
+    "line_bbox": [
+     119,
+     527,
+     357,
+     560
+    ]
+   },
+   "patient_age": {
+    "text": "14",
+    "bbox": [
+     218,
+     585,
+     360,
+     620
+    ],
+    "raw": "14 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     120,
+     585,
+     360,
+     620
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     168,
+     652,
+     228,
+     681
+    ],
+    "raw": "Pria",
+    "label": "JK: ",
+    "line_bbox": [
+     112,
+     652,
+     228,
+     689
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     525,
+     1208,
+     755,
+     1274
+    ],
+    "raw": "",
+    "line_bbox": [
+     525,
+     1208,
+     755,
+     1274
+    ]
+   },
+   "prescription_date": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": false,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "prescription_date",
+  "image_path": "data/synthetic/clean/SYN_063.png"
+ },
+ {
+  "document_id": "SYN_064",
+  "writer_id": "SYN04",
+  "source": "synthetic_digital",
+  "paper_brightness": 249,
+  "fields": {
+   "doctor_name": {
+    "text": "Joko Hakim",
+    "bbox": [
+     166,
+     123,
+     364,
+     150
+    ],
+    "raw": "dr. Joko Hakim",
+    "label": "Dokter: ",
+    "line_bbox": [
+     57,
+     123,
+     364,
+     150
+    ]
+   },
+   "sip": {
+    "text": "774/4989/DPMPTSP/2026",
+    "bbox": [
+     124,
+     180,
+     467,
+     209
+    ],
+    "raw": "774/4989/DPMPTSP/2026",
+    "label": "SIP: ",
+    "line_bbox": [
+     59,
+     180,
+     467,
+     209
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-07-09",
+    "bbox": [
+     620,
+     363,
+     794,
+     396
+    ],
+    "raw": "Tgl. 9-7-2026",
+    "label": "",
+    "line_bbox": [
+     620,
+     363,
+     794,
+     396
+    ]
+   },
+   "patient_age": {
+    "text": "73",
+    "bbox": [
+     120,
+     539,
+     183,
+     565
+    ],
+    "raw": "73 th",
+    "label": "",
+    "line_bbox": [
+     120,
+     539,
+     183,
+     565
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     183,
+     599,
+     275,
+     624
+    ],
+    "raw": "Wanita",
+    "label": "Sex: ",
+    "line_bbox": [
+     119,
+     599,
+     275,
+     624
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     68,
+     1109,
+     382,
+     1218
+    ],
+    "raw": "",
+    "line_bbox": [
+     68,
+     1109,
+     382,
+     1218
+    ]
+   },
+   "patient_name": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": false,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "patient_name",
+  "image_path": "data/synthetic/clean/SYN_064.png"
+ },
+ {
+  "document_id": "SYN_065",
+  "writer_id": "SYN05",
+  "source": "synthetic_digital",
+  "paper_brightness": 243,
+  "fields": {
+   "doctor_name": {
+    "text": "Fajar Permata",
+    "bbox": [
+     330,
+     93,
+     532,
+     132
+    ],
+    "raw": "dr. Fajar Permata",
+    "label": "",
+    "line_bbox": [
+     330,
+     93,
+     532,
+     132
+    ]
+   },
+   "sip": {
+    "text": "505/2863/DPMPTSP/2025",
+    "bbox": [
+     392,
+     159,
+     699,
+     194
+    ],
+    "raw": "505/2863/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     329,
+     159,
+     699,
+     194
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-09-22",
+    "bbox": [
+     58,
+     1292,
+     387,
+     1334
+    ],
+    "raw": "Jakarta, 22 September 2025",
+    "label": "",
+    "line_bbox": [
+     58,
+     1292,
+     387,
+     1334
+    ]
+   },
+   "patient_name": {
+    "text": "Maya Lestari",
+    "bbox": [
+     97,
+     452,
+     250,
+     488
+    ],
+    "raw": "Maya Lestari",
+    "label": "Pt. ",
+    "line_bbox": [
+     59,
+     452,
+     250,
+     490
+    ]
+   },
+   "patient_age": {
+    "text": "52",
+    "bbox": [
+     135,
+     516,
+     238,
+     549
+    ],
+    "raw": "52 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     61,
+     516,
+     238,
+     553
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     107,
+     578,
+     154,
+     605
+    ],
+    "raw": "Pria",
+    "label": "JK: ",
+    "line_bbox": [
+     59,
+     578,
+     154,
+     607
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     554,
+     1171,
+     839,
+     1297
+    ],
+    "raw": "",
+    "line_bbox": [
+     554,
+     1171,
+     839,
+     1297
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_065.png"
+ },
+ {
+  "document_id": "SYN_066",
+  "writer_id": "SYN06",
+  "source": "synthetic_digital",
+  "paper_brightness": 245,
+  "fields": {
+   "doctor_name": {
+    "text": "Putri Firmansyah",
+    "bbox": [
+     593,
+     142,
+     945,
+     193
+    ],
+    "raw": "dr. Putri Firmansyah",
+    "label": "Dokter: ",
+    "line_bbox": [
+     452,
+     142,
+     945,
+     193
+    ]
+   },
+   "sip": {
+    "text": "688/8668/DPMPTSP/2025",
+    "bbox": [
+     470,
+     220,
+     946,
+     270
+    ],
+    "raw": "688/8668/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     378,
+     220,
+     946,
+     270
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-05-01",
+    "bbox": [
+     61,
+     1309,
+     412,
+     1358
+    ],
+    "raw": "Jakarta, 1 Mei 2025",
+    "label": "",
+    "line_bbox": [
+     60,
+     1309,
+     412,
+     1358
+    ]
+   },
+   "patient_name": {
+    "text": "Indra Firmansyah",
+    "bbox": [
+     244,
+     549,
+     550,
+     604
+    ],
+    "raw": "Indra Firmansyah",
+    "label": "Pasien: ",
+    "line_bbox": [
+     119,
+     549,
+     550,
+     604
+    ]
+   },
+   "patient_age": {
+    "text": "26",
+    "bbox": [
+     213,
+     635,
+     257,
+     667
+    ],
+    "raw": "26",
+    "label": "Usia: ",
+    "line_bbox": [
+     121,
+     631,
+     257,
+     670
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     206,
+     704,
+     274,
+     751
+    ],
+    "raw": "Pria",
+    "label": "Sex: ",
+    "line_bbox": [
+     121,
+     698,
+     274,
+     751
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     84,
+     1144,
+     293,
+     1265
+    ],
+    "raw": "",
+    "line_bbox": [
+     84,
+     1144,
+     293,
+     1265
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_066.png"
+ },
+ {
+  "document_id": "SYN_067",
+  "writer_id": "SYN07",
+  "source": "synthetic_digital",
+  "paper_brightness": 244,
+  "fields": {
+   "doctor_name": {
+    "text": "Fajar Pratama",
+    "bbox": [
+     455,
+     140,
+     736,
+     175
+    ],
+    "raw": "dr. Fajar Pratama",
+    "label": "Dokter: ",
+    "line_bbox": [
+     327,
+     140,
+     736,
+     175
+    ]
+   },
+   "sip": {
+    "text": "732/6122/DPMPTSP/2026",
+    "bbox": [
+     402,
+     198,
+     811,
+     235
+    ],
+    "raw": "732/6122/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     330,
+     198,
+     811,
+     235
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-11-12",
+    "bbox": [
+     505,
+     359,
+     949,
+     395
+    ],
+    "raw": "Jakarta, 12 November 2026",
+    "label": "",
+    "line_bbox": [
+     505,
+     359,
+     949,
+     395
+    ]
+   },
+   "patient_name": {
+    "text": "Maya Lestari",
+    "bbox": [
+     229,
+     516,
+     438,
+     549
+    ],
+    "raw": "Maya Lestari",
+    "label": "Nama: ",
+    "line_bbox": [
+     116,
+     514,
+     438,
+     549
+    ]
+   },
+   "patient_age": {
+    "text": "58",
+    "bbox": [
+     221,
+     574,
+     360,
+     605
+    ],
+    "raw": "58 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     121,
+     573,
+     360,
+     605
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     193,
+     633,
+     331,
+     663
+    ],
+    "raw": "Laki-laki",
+    "label": "Sex: ",
+    "line_bbox": [
+     119,
+     632,
+     331,
+     663
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     91,
+     1088,
+     351,
+     1216
+    ],
+    "raw": "",
+    "line_bbox": [
+     91,
+     1088,
+     351,
+     1216
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_067.png"
+ },
+ {
+  "document_id": "SYN_068",
+  "writer_id": "SYN08",
+  "source": "synthetic_digital",
+  "paper_brightness": 249,
+  "fields": {
+   "doctor_name": {
+    "text": "Maya Rahman",
+    "bbox": [
+     458,
+     135,
+     748,
+     176
+    ],
+    "raw": "dr. Maya Rahman",
+    "label": "Dokter: ",
+    "line_bbox": [
+     329,
+     130,
+     748,
+     177
+    ]
+   },
+   "sip": {
+    "text": "594/3733/DPMPTSP/2026",
+    "bbox": [
+     410,
+     202,
+     827,
+     238
+    ],
+    "raw": "594/3733/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     328,
+     202,
+     827,
+     247
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-07-27",
+    "bbox": [
+     599,
+     265,
+     840,
+     304
+    ],
+    "raw": "Tgl. 27-7-2026",
+    "label": "",
+    "line_bbox": [
+     599,
+     265,
+     840,
+     304
+    ]
+   },
+   "patient_name": {
+    "text": "Gita Saputra",
+    "bbox": [
+     109,
+     455,
+     315,
+     501
+    ],
+    "raw": "Gita Saputra",
+    "label": "Pt. ",
+    "line_bbox": [
+     59,
+     455,
+     315,
+     501
+    ]
+   },
+   "patient_age": {
+    "text": "39",
+    "bbox": [
+     147,
+     530,
+     188,
+     567
+    ],
+    "raw": "39",
+    "label": "Usia: ",
+    "line_bbox": [
+     60,
+     526,
+     188,
+     567
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     299,
+     591,
+     487,
+     627
+    ],
+    "raw": "Perempuan",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     54,
+     588,
+     487,
+     627
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     89,
+     1150,
+     344,
+     1246
+    ],
+    "raw": "",
+    "line_bbox": [
+     89,
+     1150,
+     344,
+     1246
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_068.png"
+ },
+ {
+  "document_id": "SYN_069",
+  "writer_id": "SYN09",
+  "source": "synthetic_digital",
+  "paper_brightness": 243,
+  "fields": {
+   "doctor_name": {
+    "text": "Nanda Kusuma",
+    "bbox": [
+     59,
+     147,
+     459,
+     186
+    ],
+    "raw": "dr. Nanda Kusuma, Sp.A",
+    "label": "",
+    "line_bbox": [
+     59,
+     147,
+     459,
+     186
+    ]
+   },
+   "sip": {
+    "text": "592/4959/DPMPTSP/2026",
+    "bbox": [
+     133,
+     217,
+     571,
+     259
+    ],
+    "raw": "592/4959/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     58,
+     217,
+     571,
+     259
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-08-15",
+    "bbox": [
+     620,
+     361,
+     804,
+     403
+    ],
+    "raw": "15/08/2026",
+    "label": "",
+    "line_bbox": [
+     620,
+     361,
+     804,
+     403
+    ]
+   },
+   "patient_name": {
+    "text": "Gita Rahman",
+    "bbox": [
+     175,
+     476,
+     389,
+     513
+    ],
+    "raw": "Gita Rahman",
+    "label": "Nama: ",
+    "line_bbox": [
+     58,
+     476,
+     389,
+     513
+    ]
+   },
+   "patient_age": {
+    "text": "13",
+    "bbox": [
+     161,
+     549,
+     303,
+     582
+    ],
+    "raw": "13 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     61,
+     549,
+     303,
+     584
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     134,
+     626,
+     157,
+     654
+    ],
+    "raw": "P",
+    "label": "Sex: ",
+    "line_bbox": [
+     58,
+     626,
+     157,
+     654
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     560,
+     1117,
+     858,
+     1205
+    ],
+    "raw": "",
+    "line_bbox": [
+     560,
+     1117,
+     858,
+     1205
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_069.png"
+ },
+ {
+  "document_id": "SYN_070",
+  "writer_id": "SYN10",
+  "source": "synthetic_digital",
+  "paper_brightness": 247,
+  "fields": {
+   "doctor_name": {
+    "text": "Fajar Permata",
+    "bbox": [
+     423,
+     76,
+     625,
+     113
+    ],
+    "raw": "dr. Fajar Permata",
+    "label": "Dokter: ",
+    "line_bbox": [
+     329,
+     76,
+     625,
+     113
+    ]
+   },
+   "sip": {
+    "text": "802/7010/DPMPTSP/2025",
+    "bbox": [
+     394,
+     131,
+     701,
+     171
+    ],
+    "raw": "802/7010/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     330,
+     131,
+     701,
+     171
+    ]
+   },
+   "patient_name": {
+    "text": "Maya Rahman",
+    "bbox": [
+     158,
+     424,
+     326,
+     452
+    ],
+    "raw": "Maya Rahman",
+    "label": "Pt. ",
+    "line_bbox": [
+     119,
+     418,
+     326,
+     452
+    ]
+   },
+   "patient_age": {
+    "text": "79",
+    "bbox": [
+     195,
+     481,
+     295,
+     510
+    ],
+    "raw": "79 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     121,
+     479,
+     295,
+     510
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     166,
+     540,
+     264,
+     568
+    ],
+    "raw": "Laki-laki",
+    "label": "JK: ",
+    "line_bbox": [
+     118,
+     538,
+     264,
+     569
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     552,
+     1182,
+     795,
+     1312
+    ],
+    "raw": "",
+    "line_bbox": [
+     552,
+     1182,
+     795,
+     1312
+    ]
+   },
+   "prescription_date": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": false,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "prescription_date",
+  "image_path": "data/synthetic/clean/SYN_070.png"
+ },
+ {
+  "document_id": "SYN_071",
+  "writer_id": "SYN11",
+  "source": "synthetic_digital",
+  "paper_brightness": 250,
+  "fields": {
+   "doctor_name": {
+    "text": "Yuda Permata",
+    "bbox": [
+     559,
+     112,
+     874,
+     153
+    ],
+    "raw": "dr. Yuda Permata",
+    "label": "",
+    "line_bbox": [
+     559,
+     112,
+     874,
+     153
+    ]
+   },
+   "sip": {
+    "text": "994/3179/DPMPTSP/2025",
+    "bbox": [
+     449,
+     183,
+     945,
+     223
+    ],
+    "raw": "994/3179/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     352,
+     183,
+     945,
+     223
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-06-17",
+    "bbox": [
+     60,
+     1310,
+     332,
+     1351
+    ],
+    "raw": "Tgl. 17-6-2025",
+    "label": "",
+    "line_bbox": [
+     60,
+     1310,
+     332,
+     1351
+    ]
+   },
+   "patient_name": {
+    "text": "Wulan Rahman",
+    "bbox": [
+     117,
+     425,
+     381,
+     469
+    ],
+    "raw": "Wulan Rahman",
+    "label": "Pt. ",
+    "line_bbox": [
+     59,
+     425,
+     381,
+     469
+    ]
+   },
+   "patient_age": {
+    "text": "61",
+    "bbox": [
+     168,
+     501,
+     322,
+     539
+    ],
+    "raw": "61 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     61,
+     501,
+     322,
+     541
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     152,
+     578,
+     173,
+     609
+    ],
+    "raw": "L",
+    "label": "Sex: ",
+    "line_bbox": [
+     61,
+     577,
+     173,
+     613
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     528,
+     1179,
+     770,
+     1312
+    ],
+    "raw": "",
+    "line_bbox": [
+     528,
+     1179,
+     770,
+     1312
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_071.png"
+ },
+ {
+  "document_id": "SYN_072",
+  "writer_id": "SYN12",
+  "source": "synthetic_digital",
+  "paper_brightness": 240,
+  "fields": {
+   "doctor_name": {
+    "text": "Adi Rahman",
+    "bbox": [
+     558,
+     137,
+     844,
+     172
+    ],
+    "raw": "dr. Adi Rahman",
+    "label": "",
+    "line_bbox": [
+     558,
+     137,
+     844,
+     172
+    ]
+   },
+   "sip": {
+    "text": "469/1724/DPMPTSP/2026",
+    "bbox": [
+     466,
+     207,
+     944,
+     246
+    ],
+    "raw": "469/1724/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     386,
+     207,
+     944,
+     246
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-03-03",
+    "bbox": [
+     620,
+     363,
+     863,
+     406
+    ],
+    "raw": "Tgl. 3-3-2026",
+    "label": "",
+    "line_bbox": [
+     620,
+     363,
+     863,
+     406
+    ]
+   },
+   "patient_name": {
+    "text": "Dewi Permata",
+    "bbox": [
+     246,
+     534,
+     506,
+     568
+    ],
+    "raw": "Dewi Permata",
+    "label": "Nama: ",
+    "line_bbox": [
+     117,
+     534,
+     506,
+     568
+    ]
+   },
+   "patient_age": {
+    "text": "68",
+    "bbox": [
+     237,
+     599,
+     399,
+     636
+    ],
+    "raw": "68 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     121,
+     599,
+     399,
+     636
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     179,
+     673,
+     205,
+     703
+    ],
+    "raw": "P",
+    "label": "JK: ",
+    "line_bbox": [
+     112,
+     672,
+     205,
+     709
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     80,
+     1050,
+     305,
+     1168
+    ],
+    "raw": "",
+    "line_bbox": [
+     80,
+     1050,
+     305,
+     1168
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_072.png"
+ },
+ {
+  "document_id": "SYN_073",
+  "writer_id": "SYN01",
+  "source": "synthetic_digital",
+  "paper_brightness": 249,
+  "fields": {
+   "doctor_name": {
+    "text": "Budi Utami",
+    "bbox": [
+     615,
+     81,
+     946,
+     123
+    ],
+    "raw": "dr. Budi Utami, Sp.JP",
+    "label": "Dokter: ",
+    "line_bbox": [
+     484,
+     81,
+     946,
+     123
+    ]
+   },
+   "sip": {
+    "text": "770/2498/DPMPTSP/2026",
+    "bbox": [
+     519,
+     147,
+     946,
+     187
+    ],
+    "raw": "770/2498/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     446,
+     147,
+     946,
+     187
+    ]
+   },
+   "patient_name": {
+    "text": "Dewi Santoso",
+    "bbox": [
+     113,
+     499,
+     320,
+     532
+    ],
+    "raw": "Dewi Santoso",
+    "label": "Pt. ",
+    "line_bbox": [
+     59,
+     498,
+     320,
+     533
+    ]
+   },
+   "patient_age": {
+    "text": "53",
+    "bbox": [
+     146,
+     565,
+     185,
+     598
+    ],
+    "raw": "53",
+    "label": "Usia: ",
+    "line_bbox": [
+     61,
+     565,
+     185,
+     598
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     290,
+     635,
+     400,
+     668
+    ],
+    "raw": "Wanita",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     60,
+     631,
+     400,
+     669
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     551,
+     1121,
+     755,
+     1240
+    ],
+    "raw": "",
+    "line_bbox": [
+     551,
+     1121,
+     755,
+     1240
+    ]
+   },
+   "prescription_date": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": false,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "prescription_date",
+  "image_path": "data/synthetic/clean/SYN_073.png"
+ },
+ {
+  "document_id": "SYN_074",
+  "writer_id": "SYN02",
+  "source": "synthetic_digital",
+  "paper_brightness": 245,
+  "fields": {
+   "doctor_name": {
+    "text": "Fajar Nugroho",
+    "bbox": [
+     559,
+     70,
+     939,
+     112
+    ],
+    "raw": "dr. Fajar Nugroho",
+    "label": "",
+    "line_bbox": [
+     559,
+     70,
+     939,
+     112
+    ]
+   },
+   "sip": {
+    "text": "888/7068/DPMPTSP/2025",
+    "bbox": [
+     397,
+     142,
+     939,
+     185
+    ],
+    "raw": "888/7068/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     304,
+     142,
+     939,
+     185
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-04-03",
+    "bbox": [
+     600,
+     197,
+     835,
+     248
+    ],
+    "raw": "03/04/2025",
+    "label": "",
+    "line_bbox": [
+     600,
+     197,
+     835,
+     248
+    ]
+   },
+   "patient_name": {
+    "text": "Okta Wijaya",
+    "bbox": [
+     218,
+     415,
+     468,
+     466
+    ],
+    "raw": "Okta Wijaya",
+    "label": "Pasien: ",
+    "line_bbox": [
+     57,
+     415,
+     468,
+     466
+    ]
+   },
+   "patient_age": {
+    "text": "8",
+    "bbox": [
+     60,
+     487,
+     137,
+     529
+    ],
+    "raw": "8 th",
+    "label": "",
+    "line_bbox": [
+     60,
+     487,
+     137,
+     529
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     125,
+     576,
+     156,
+     605
+    ],
+    "raw": "P",
+    "label": "JK: ",
+    "line_bbox": [
+     51,
+     567,
+     156,
+     605
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     566,
+     1185,
+     787,
+     1285
+    ],
+    "raw": "",
+    "line_bbox": [
+     566,
+     1185,
+     787,
+     1285
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_074.png"
+ },
+ {
+  "document_id": "SYN_075",
+  "writer_id": "SYN03",
+  "source": "synthetic_digital",
+  "paper_brightness": 239,
+  "fields": {
+   "doctor_name": {
+    "text": "Hana Lestari",
+    "bbox": [
+     329,
+     152,
+     696,
+     185
+    ],
+    "raw": "dr. Hana Lestari, Sp.PD",
+    "label": "",
+    "line_bbox": [
+     329,
+     152,
+     696,
+     185
+    ]
+   },
+   "sip": {
+    "text": "824/4001/DPMPTSP/2026",
+    "bbox": [
+     397,
+     210,
+     799,
+     251
+    ],
+    "raw": "824/4001/DPMPTSP/2026",
+    "label": "SIP: ",
+    "line_bbox": [
+     329,
+     210,
+     799,
+     251
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-01-16",
+    "bbox": [
+     599,
+     327,
+     833,
+     360
+    ],
+    "raw": "Tgl. 16-1-2026",
+    "label": "",
+    "line_bbox": [
+     599,
+     327,
+     833,
+     360
+    ]
+   },
+   "patient_name": {
+    "text": "Budi Nugroho",
+    "bbox": [
+     232,
+     539,
+     449,
+     573
+    ],
+    "raw": "Budi Nugroho",
+    "label": "Nama: ",
+    "line_bbox": [
+     119,
+     539,
+     449,
+     575
+    ]
+   },
+   "patient_age": {
+    "text": "71",
+    "bbox": [
+     120,
+     605,
+     201,
+     634
+    ],
+    "raw": "71 th",
+    "label": "",
+    "line_bbox": [
+     120,
+     605,
+     201,
+     634
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     347,
+     669,
+     529,
+     702
+    ],
+    "raw": "Perempuan",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     113,
+     666,
+     529,
+     702
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     574,
+     1177,
+     761,
+     1280
+    ],
+    "raw": "",
+    "line_bbox": [
+     574,
+     1177,
+     761,
+     1280
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_075.png"
+ },
+ {
+  "document_id": "SYN_076",
+  "writer_id": "SYN04",
+  "source": "synthetic_digital",
+  "paper_brightness": 241,
+  "fields": {
+   "doctor_name": {
+    "text": "Sari Utami",
+    "bbox": [
+     662,
+     125,
+     949,
+     158
+    ],
+    "raw": "dr. Sari Utami, Sp.KK",
+    "label": "Dokter: ",
+    "line_bbox": [
+     554,
+     125,
+     949,
+     158
+    ]
+   },
+   "sip": {
+    "text": "469/9903/DPMPTSP/2025",
+    "bbox": [
+     601,
+     181,
+     949,
+     210
+    ],
+    "raw": "469/9903/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     531,
+     181,
+     949,
+     210
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-09-12",
+    "bbox": [
+     60,
+     1305,
+     251,
+     1335
+    ],
+    "raw": "Tgl. 12-9-2025",
+    "label": "",
+    "line_bbox": [
+     60,
+     1305,
+     251,
+     1335
+    ]
+   },
+   "patient_name": {
+    "text": "Tono Hakim",
+    "bbox": [
+     163,
+     408,
+     322,
+     436
+    ],
+    "raw": "Tono Hakim",
+    "label": "Pt. ",
+    "line_bbox": [
+     118,
+     408,
+     322,
+     436
+    ]
+   },
+   "patient_age": {
+    "text": "80",
+    "bbox": [
+     203,
+     467,
+     315,
+     493
+    ],
+    "raw": "80 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     120,
+     467,
+     315,
+     493
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     560,
+     1156,
+     796,
+     1263
+    ],
+    "raw": "",
+    "line_bbox": [
+     560,
+     1156,
+     796,
+     1263
+    ]
+   },
+   "patient_gender": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": false
+  },
+  "complete": false,
+  "missing_field": "patient_gender",
+  "image_path": "data/synthetic/clean/SYN_076.png"
+ },
+ {
+  "document_id": "SYN_077",
+  "writer_id": "SYN05",
+  "source": "synthetic_digital",
+  "paper_brightness": 249,
+  "fields": {
+   "doctor_name": {
+    "text": "Rangga Rahman",
+    "bbox": [
+     329,
+     118,
+     650,
+     157
+    ],
+    "raw": "dr. Rangga Rahman, Sp.JP",
+    "label": "",
+    "line_bbox": [
+     329,
+     118,
+     650,
+     157
+    ]
+   },
+   "sip": {
+    "text": "854/8844/DPMPTSP/2026",
+    "bbox": [
+     396,
+     176,
+     706,
+     217
+    ],
+    "raw": "854/8844/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     329,
+     176,
+     706,
+     217
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-12-28",
+    "bbox": [
+     619,
+     354,
+     939,
+     392
+    ],
+    "raw": "Jakarta, 28 Desember 2026",
+    "label": "",
+    "line_bbox": [
+     619,
+     354,
+     939,
+     392
+    ]
+   },
+   "patient_age": {
+    "text": "4",
+    "bbox": [
+     128,
+     545,
+     216,
+     577
+    ],
+    "raw": "4 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     60,
+     544,
+     216,
+     577
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     107,
+     610,
+     122,
+     635
+    ],
+    "raw": "L",
+    "label": "JK: ",
+    "line_bbox": [
+     59,
+     603,
+     122,
+     635
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     68,
+     1138,
+     325,
+     1292
+    ],
+    "raw": "",
+    "line_bbox": [
+     68,
+     1138,
+     325,
+     1292
+    ]
+   },
+   "patient_name": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": false,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "patient_name",
+  "image_path": "data/synthetic/clean/SYN_077.png"
+ },
+ {
+  "document_id": "SYN_078",
+  "writer_id": "SYN06",
+  "source": "synthetic_digital",
+  "paper_brightness": 245,
+  "fields": {
+   "doctor_name": {
+    "text": "Budi Saputra",
+    "bbox": [
+     660,
+     127,
+     947,
+     185
+    ],
+    "raw": "dr. Budi Saputra",
+    "label": "Dokter: ",
+    "line_bbox": [
+     519,
+     127,
+     947,
+     185
+    ]
+   },
+   "sip": {
+    "text": "849/1794/DPMPTSP/2026",
+    "bbox": [
+     477,
+     200,
+     944,
+     255
+    ],
+    "raw": "849/1794/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     383,
+     200,
+     944,
+     255
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-06-17",
+    "bbox": [
+     59,
+     1305,
+     318,
+     1354
+    ],
+    "raw": "Tgl. 17-6-2026",
+    "label": "",
+    "line_bbox": [
+     59,
+     1305,
+     318,
+     1354
+    ]
+   },
+   "patient_name": {
+    "text": "Okta Saputra",
+    "bbox": [
+     174,
+     558,
+     411,
+     604
+    ],
+    "raw": "Okta Saputra",
+    "label": "Pt. ",
+    "line_bbox": [
+     120,
+     558,
+     411,
+     608
+    ]
+   },
+   "patient_age": {
+    "text": "60",
+    "bbox": [
+     214,
+     641,
+     259,
+     680
+    ],
+    "raw": "60",
+    "label": "Usia: ",
+    "line_bbox": [
+     121,
+     641,
+     259,
+     680
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     374,
+     703,
+     495,
+     756
+    ],
+    "raw": "Wanita",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     120,
+     699,
+     495,
+     756
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     547,
+     1190,
+     827,
+     1301
+    ],
+    "raw": "",
+    "line_bbox": [
+     547,
+     1190,
+     827,
+     1301
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_078.png"
+ },
+ {
+  "document_id": "SYN_079",
+  "writer_id": "SYN07",
+  "source": "synthetic_digital",
+  "paper_brightness": 249,
+  "fields": {
+   "sip": {
+    "text": "494/4327/DPMPTSP/2025",
+    "bbox": [
+     536,
+     160,
+     947,
+     191
+    ],
+    "raw": "494/4327/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     466,
+     160,
+     947,
+     191
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-01-05",
+    "bbox": [
+     578,
+     261,
+     949,
+     297
+    ],
+    "raw": "Jakarta, 5 Januari 2025",
+    "label": "",
+    "line_bbox": [
+     578,
+     261,
+     949,
+     297
+    ]
+   },
+   "patient_name": {
+    "text": "Adi Permata",
+    "bbox": [
+     106,
+     435,
+     303,
+     464
+    ],
+    "raw": "Adi Permata",
+    "label": "Pt. ",
+    "line_bbox": [
+     57,
+     434,
+     303,
+     464
+    ]
+   },
+   "patient_age": {
+    "text": "68",
+    "bbox": [
+     148,
+     496,
+     185,
+     523
+    ],
+    "raw": "68",
+    "label": "Usia: ",
+    "line_bbox": [
+     61,
+     494,
+     185,
+     523
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     286,
+     555,
+     308,
+     581
+    ],
+    "raw": "L",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     51,
+     554,
+     308,
+     586
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     78,
+     1039,
+     356,
+     1147
+    ],
+    "raw": "",
+    "line_bbox": [
+     78,
+     1039,
+     356,
+     1147
+    ]
+   },
+   "doctor_name": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": false,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "doctor_name",
+  "image_path": "data/synthetic/clean/SYN_079.png"
+ },
+ {
+  "document_id": "SYN_080",
+  "writer_id": "SYN08",
+  "source": "synthetic_digital",
+  "paper_brightness": 243,
+  "fields": {
+   "doctor_name": {
+    "text": "Lestari Santoso",
+    "bbox": [
+     535,
+     94,
+     946,
+     133
+    ],
+    "raw": "dr. Lestari Santoso, Sp.JP",
+    "label": "Dokter: ",
+    "line_bbox": [
+     405,
+     93,
+     946,
+     133
+    ]
+   },
+   "sip": {
+    "text": "799/1389/DPMPTSP/2025",
+    "bbox": [
+     532,
+     153,
+     946,
+     195
+    ],
+    "raw": "799/1389/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     459,
+     153,
+     946,
+     195
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-09-10",
+    "bbox": [
+     599,
+     262,
+     841,
+     304
+    ],
+    "raw": "Tgl. 10-9-2025",
+    "label": "",
+    "line_bbox": [
+     599,
+     262,
+     841,
+     304
+    ]
+   },
+   "patient_name": {
+    "text": "Indra Santoso",
+    "bbox": [
+     109,
+     459,
+     336,
+     495
+    ],
+    "raw": "Indra Santoso",
+    "label": "Pt. ",
+    "line_bbox": [
+     58,
+     459,
+     336,
+     495
+    ]
+   },
+   "patient_age": {
+    "text": "20",
+    "bbox": [
+     161,
+     523,
+     310,
+     560
+    ],
+    "raw": "20 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     60,
+     523,
+     310,
+     560
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     136,
+     584,
+     275,
+     624
+    ],
+    "raw": "Laki-laki",
+    "label": "Sex: ",
+    "line_bbox": [
+     58,
+     584,
+     275,
+     624
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     70,
+     1113,
+     313,
+     1201
+    ],
+    "raw": "",
+    "line_bbox": [
+     70,
+     1113,
+     313,
+     1201
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_080.png"
+ },
+ {
+  "document_id": "SYN_081",
+  "writer_id": "SYN09",
+  "source": "synthetic_digital",
+  "paper_brightness": 244,
+  "fields": {
+   "doctor_name": {
+    "text": "Nanda Rahman",
+    "bbox": [
+     517,
+     88,
+     954,
+     127
+    ],
+    "raw": "dr. Nanda Rahman, Sp.KK",
+    "label": "",
+    "line_bbox": [
+     517,
+     88,
+     954,
+     127
+    ]
+   },
+   "sip": {
+    "text": "715/9420/DPMPTSP/2026",
+    "bbox": [
+     511,
+     157,
+     945,
+     195
+    ],
+    "raw": "715/9420/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     435,
+     157,
+     945,
+     195
+    ]
+   },
+   "patient_name": {
+    "text": "Adi Saputra",
+    "bbox": [
+     231,
+     431,
+     426,
+     471
+    ],
+    "raw": "Adi Saputra",
+    "label": "Nama: ",
+    "line_bbox": [
+     118,
+     431,
+     426,
+     471
+    ]
+   },
+   "patient_age": {
+    "text": "5",
+    "bbox": [
+     221,
+     508,
+     343,
+     539
+    ],
+    "raw": "5 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     121,
+     508,
+     343,
+     543
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     192,
+     579,
+     219,
+     608
+    ],
+    "raw": "P",
+    "label": "Sex: ",
+    "line_bbox": [
+     119,
+     579,
+     219,
+     612
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     78,
+     1103,
+     324,
+     1211
+    ],
+    "raw": "",
+    "line_bbox": [
+     78,
+     1103,
+     324,
+     1211
+    ]
+   },
+   "prescription_date": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": false,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "prescription_date",
+  "image_path": "data/synthetic/clean/SYN_081.png"
+ },
+ {
+  "document_id": "SYN_082",
+  "writer_id": "SYN10",
+  "source": "synthetic_digital",
+  "paper_brightness": 250,
+  "fields": {
+   "doctor_name": {
+    "text": "Budi Permata",
+    "bbox": [
+     420,
+     105,
+     615,
+     137
+    ],
+    "raw": "dr. Budi Permata",
+    "label": "Dokter: ",
+    "line_bbox": [
+     329,
+     105,
+     615,
+     137
+    ]
+   },
+   "sip": {
+    "text": "586/9307/DPMPTSP/2025",
+    "bbox": [
+     384,
+     160,
+     695,
+     195
+    ],
+    "raw": "586/9307/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     329,
+     160,
+     695,
+     198
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-05-02",
+    "bbox": [
+     620,
+     352,
+     748,
+     389
+    ],
+    "raw": "02/05/2025",
+    "label": "",
+    "line_bbox": [
+     620,
+     352,
+     748,
+     389
+    ]
+   },
+   "patient_age": {
+    "text": "78",
+    "bbox": [
+     186,
+     593,
+     215,
+     623
+    ],
+    "raw": "78",
+    "label": "Usia: ",
+    "line_bbox": [
+     119,
+     593,
+     215,
+     625
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     295,
+     654,
+     428,
+     693
+    ],
+    "raw": "Perempuan",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     118,
+     650,
+     428,
+     693
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     561,
+     1161,
+     823,
+     1268
+    ],
+    "raw": "",
+    "line_bbox": [
+     561,
+     1161,
+     823,
+     1268
+    ]
+   },
+   "patient_name": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": false,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "patient_name",
+  "image_path": "data/synthetic/clean/SYN_082.png"
+ },
+ {
+  "document_id": "SYN_083",
+  "writer_id": "SYN11",
+  "source": "synthetic_digital",
+  "paper_brightness": 238,
+  "fields": {
+   "doctor_name": {
+    "text": "Rangga Nugroho",
+    "bbox": [
+     457,
+     105,
+     944,
+     151
+    ],
+    "raw": "dr. Rangga Nugroho, Sp.KK",
+    "label": "Dokter: ",
+    "line_bbox": [
+     309,
+     104,
+     944,
+     151
+    ]
+   },
+   "sip": {
+    "text": "472/9178/DPMPTSP/2026",
+    "bbox": [
+     447,
+     173,
+     943,
+     215
+    ],
+    "raw": "472/9178/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     353,
+     173,
+     943,
+     215
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-09-28",
+    "bbox": [
+     621,
+     365,
+     899,
+     412
+    ],
+    "raw": "Tgl. 28-9-2026",
+    "label": "",
+    "line_bbox": [
+     620,
+     365,
+     899,
+     412
+    ]
+   },
+   "patient_name": {
+    "text": "Yuda Pratama",
+    "bbox": [
+     190,
+     510,
+     441,
+     549
+    ],
+    "raw": "Yuda Pratama",
+    "label": "Pasien: ",
+    "line_bbox": [
+     59,
+     509,
+     441,
+     549
+    ]
+   },
+   "patient_age": {
+    "text": "24",
+    "bbox": [
+     168,
+     582,
+     327,
+     618
+    ],
+    "raw": "24 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     61,
+     581,
+     327,
+     618
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     150,
+     658,
+     170,
+     688
+    ],
+    "raw": "P",
+    "label": "Sex: ",
+    "line_bbox": [
+     60,
+     653,
+     170,
+     689
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     72,
+     1115,
+     366,
+     1216
+    ],
+    "raw": "",
+    "line_bbox": [
+     72,
+     1115,
+     366,
+     1216
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_083.png"
+ },
+ {
+  "document_id": "SYN_084",
+  "writer_id": "SYN12",
+  "source": "synthetic_digital",
+  "paper_brightness": 244,
+  "fields": {
+   "doctor_name": {
+    "text": "Rangga Saputra",
+    "bbox": [
+     476,
+     116,
+     836,
+     161
+    ],
+    "raw": "dr. Rangga Saputra",
+    "label": "Dokter: ",
+    "line_bbox": [
+     327,
+     116,
+     836,
+     161
+    ]
+   },
+   "sip": {
+    "text": "521/9625/DPMPTSP/2026",
+    "bbox": [
+     412,
+     188,
+     888,
+     226
+    ],
+    "raw": "521/9625/DPMPTSP/2026",
+    "label": "SIP: ",
+    "line_bbox": [
+     329,
+     188,
+     888,
+     226
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-05-14",
+    "bbox": [
+     60,
+     1304,
+     267,
+     1338
+    ],
+    "raw": "14/05/2026",
+    "label": "",
+    "line_bbox": [
+     60,
+     1304,
+     267,
+     1338
+    ]
+   },
+   "patient_name": {
+    "text": "Yuda Lestari",
+    "bbox": [
+     118,
+     496,
+     350,
+     531
+    ],
+    "raw": "Yuda Lestari",
+    "label": "Pt. ",
+    "line_bbox": [
+     58,
+     496,
+     350,
+     532
+    ]
+   },
+   "patient_age": {
+    "text": "78",
+    "bbox": [
+     163,
+     567,
+     207,
+     601
+    ],
+    "raw": "78",
+    "label": "Usia: ",
+    "line_bbox": [
+     62,
+     564,
+     207,
+     601
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     117,
+     632,
+     192,
+     670
+    ],
+    "raw": "Pria",
+    "label": "JK: ",
+    "line_bbox": [
+     54,
+     632,
+     192,
+     675
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     562,
+     1172,
+     796,
+     1317
+    ],
+    "raw": "",
+    "line_bbox": [
+     562,
+     1172,
+     796,
+     1317
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_084.png"
+ },
+ {
+  "document_id": "SYN_085",
+  "writer_id": "SYN01",
+  "source": "synthetic_digital",
+  "paper_brightness": 242,
+  "fields": {
+   "doctor_name": {
+    "text": "Lestari Saputra",
+    "bbox": [
+     331,
+     86,
+     738,
+     130
+    ],
+    "raw": "dr. Lestari Saputra, Sp.JP",
+    "label": "",
+    "line_bbox": [
+     330,
+     86,
+     738,
+     130
+    ]
+   },
+   "sip": {
+    "text": "912/9272/DPMPTSP/2025",
+    "bbox": [
+     407,
+     152,
+     829,
+     188
+    ],
+    "raw": "912/9272/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     332,
+     152,
+     829,
+     188
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-03-20",
+    "bbox": [
+     621,
+     366,
+     819,
+     404
+    ],
+    "raw": "20/03/2025",
+    "label": "",
+    "line_bbox": [
+     620,
+     366,
+     819,
+     404
+    ]
+   },
+   "patient_name": {
+    "text": "Nanda Santoso",
+    "bbox": [
+     109,
+     415,
+     341,
+     453
+    ],
+    "raw": "Nanda Santoso",
+    "label": "Pt. ",
+    "line_bbox": [
+     61,
+     414,
+     341,
+     453
+    ]
+   },
+   "patient_age": {
+    "text": "14",
+    "bbox": [
+     148,
+     486,
+     184,
+     517
+    ],
+    "raw": "14",
+    "label": "Usia: ",
+    "line_bbox": [
+     61,
+     483,
+     184,
+     517
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     288,
+     547,
+     418,
+     581
+    ],
+    "raw": "Laki-laki",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     62,
+     547,
+     418,
+     584
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     68,
+     1071,
+     317,
+     1180
+    ],
+    "raw": "",
+    "line_bbox": [
+     68,
+     1071,
+     317,
+     1180
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_085.png"
+ },
+ {
+  "document_id": "SYN_086",
+  "writer_id": "SYN02",
+  "source": "synthetic_digital",
+  "paper_brightness": 244,
+  "fields": {
+   "doctor_name": {
+    "text": "Dewi Firmansyah",
+    "bbox": [
+     352,
+     112,
+     949,
+     156
+    ],
+    "raw": "dr. Dewi Firmansyah, Sp.KK",
+    "label": "",
+    "line_bbox": [
+     352,
+     112,
+     949,
+     156
+    ]
+   },
+   "sip": {
+    "text": "509/6564/DPMPTSP/2025",
+    "bbox": [
+     397,
+     182,
+     939,
+     229
+    ],
+    "raw": "509/6564/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     305,
+     182,
+     939,
+     229
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-07-06",
+    "bbox": [
+     60,
+     1301,
+     334,
+     1345
+    ],
+    "raw": "Tgl. 6-7-2025",
+    "label": "",
+    "line_bbox": [
+     60,
+     1301,
+     334,
+     1345
+    ]
+   },
+   "patient_name": {
+    "text": "Nanda Permata",
+    "bbox": [
+     276,
+     521,
+     604,
+     565
+    ],
+    "raw": "Nanda Permata",
+    "label": "Pasien: ",
+    "line_bbox": [
+     117,
+     521,
+     604,
+     565
+    ]
+   },
+   "patient_age": {
+    "text": "64",
+    "bbox": [
+     251,
+     593,
+     433,
+     631
+    ],
+    "raw": "64 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     122,
+     593,
+     433,
+     631
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     184,
+     669,
+     269,
+     703
+    ],
+    "raw": "Pria",
+    "label": "JK: ",
+    "line_bbox": [
+     111,
+     666,
+     269,
+     704
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     563,
+     1094,
+     816,
+     1168
+    ],
+    "raw": "",
+    "line_bbox": [
+     563,
+     1094,
+     816,
+     1168
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_086.png"
+ },
+ {
+  "document_id": "SYN_087",
+  "writer_id": "SYN03",
+  "source": "synthetic_digital",
+  "paper_brightness": 247,
+  "fields": {
+   "doctor_name": {
+    "text": "Eka Saputra",
+    "bbox": [
+     329,
+     95,
+     690,
+     135
+    ],
+    "raw": "dr. Eka Saputra, Sp.PD",
+    "label": "",
+    "line_bbox": [
+     329,
+     95,
+     690,
+     135
+    ]
+   },
+   "sip": {
+    "text": "807/1265/DPMPTSP/2026",
+    "bbox": [
+     395,
+     159,
+     797,
+     194
+    ],
+    "raw": "807/1265/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     328,
+     159,
+     797,
+     197
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-05-12",
+    "bbox": [
+     60,
+     1303,
+     243,
+     1338
+    ],
+    "raw": "12/05/2026",
+    "label": "",
+    "line_bbox": [
+     60,
+     1303,
+     243,
+     1338
+    ]
+   },
+   "patient_name": {
+    "text": "Nanda Wijaya",
+    "bbox": [
+     242,
+     516,
+     460,
+     562
+    ],
+    "raw": "Nanda Wijaya",
+    "label": "Pasien: ",
+    "line_bbox": [
+     120,
+     516,
+     460,
+     562
+    ]
+   },
+   "patient_age": {
+    "text": "39",
+    "bbox": [
+     119,
+     582,
+     201,
+     609
+    ],
+    "raw": "39 th",
+    "label": "",
+    "line_bbox": [
+     119,
+     582,
+     201,
+     609
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     349,
+     646,
+     366,
+     673
+    ],
+    "raw": "L",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     112,
+     640,
+     366,
+     678
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     569,
+     1184,
+     773,
+     1267
+    ],
+    "raw": "",
+    "line_bbox": [
+     569,
+     1184,
+     773,
+     1267
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_087.png"
+ },
+ {
+  "document_id": "SYN_088",
+  "writer_id": "SYN04",
+  "source": "synthetic_digital",
+  "paper_brightness": 250,
+  "fields": {
+   "doctor_name": {
+    "text": "Dewi Wijaya",
+    "bbox": [
+     437,
+     73,
+     750,
+     106
+    ],
+    "raw": "dr. Dewi Wijaya, Sp.KK",
+    "label": "Dokter: ",
+    "line_bbox": [
+     327,
+     73,
+     750,
+     106
+    ]
+   },
+   "sip": {
+    "text": "858/4223/DPMPTSP/2026",
+    "bbox": [
+     389,
+     133,
+     735,
+     161
+    ],
+    "raw": "858/4223/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     329,
+     133,
+     735,
+     161
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-02-01",
+    "bbox": [
+     599,
+     202,
+     746,
+     229
+    ],
+    "raw": "01/02/2026",
+    "label": "",
+    "line_bbox": [
+     599,
+     202,
+     746,
+     229
+    ]
+   },
+   "patient_name": {
+    "text": "Maya Pratama",
+    "bbox": [
+     162,
+     545,
+     356,
+     575
+    ],
+    "raw": "Maya Pratama",
+    "label": "Pt. ",
+    "line_bbox": [
+     119,
+     545,
+     356,
+     575
+    ]
+   },
+   "patient_age": {
+    "text": "65",
+    "bbox": [
+     119,
+     602,
+     184,
+     627
+    ],
+    "raw": "65 th",
+    "label": "",
+    "line_bbox": [
+     119,
+     602,
+     184,
+     627
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     313,
+     661,
+     406,
+     685
+    ],
+    "raw": "Wanita",
+    "label": "Jenis kelamin: ",
+    "line_bbox": [
+     118,
+     659,
+     406,
+     685
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     561,
+     1097,
+     810,
+     1191
+    ],
+    "raw": "",
+    "line_bbox": [
+     561,
+     1097,
+     810,
+     1191
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_088.png"
+ },
+ {
+  "document_id": "SYN_089",
+  "writer_id": "SYN05",
+  "source": "synthetic_digital",
+  "paper_brightness": 240,
+  "fields": {
+   "doctor_name": {
+    "text": "Maya Saputra",
+    "bbox": [
+     423,
+     137,
+     625,
+     176
+    ],
+    "raw": "dr. Maya Saputra",
+    "label": "Dokter: ",
+    "line_bbox": [
+     329,
+     137,
+     625,
+     176
+    ]
+   },
+   "sip": {
+    "text": "878/1986/DPMPTSP/2026",
+    "bbox": [
+     399,
+     198,
+     705,
+     233
+    ],
+    "raw": "878/1986/DPMPTSP/2026",
+    "label": "S.I.P ",
+    "line_bbox": [
+     329,
+     195,
+     705,
+     233
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-09-07",
+    "bbox": [
+     602,
+     251,
+     754,
+     296
+    ],
+    "raw": "Tgl. 7-9-2026",
+    "label": "",
+    "line_bbox": [
+     600,
+     251,
+     754,
+     296
+    ]
+   },
+   "patient_name": {
+    "text": "Lestari Wijaya",
+    "bbox": [
+     214,
+     455,
+     378,
+     489
+    ],
+    "raw": "Lestari Wijaya",
+    "label": "Pasien: ",
+    "line_bbox": [
+     119,
+     455,
+     378,
+     490
+    ]
+   },
+   "patient_age": {
+    "text": "43",
+    "bbox": [
+     186,
+     519,
+     218,
+     546
+    ],
+    "raw": "43",
+    "label": "Usia: ",
+    "line_bbox": [
+     120,
+     518,
+     218,
+     553
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     181,
+     583,
+     318,
+     620
+    ],
+    "raw": "Perempuan",
+    "label": "Sex: ",
+    "line_bbox": [
+     119,
+     583,
+     318,
+     620
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     91,
+     1144,
+     353,
+     1273
+    ],
+    "raw": "",
+    "line_bbox": [
+     91,
+     1144,
+     353,
+     1273
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_089.png"
+ },
+ {
+  "document_id": "SYN_090",
+  "writer_id": "SYN06",
+  "source": "synthetic_digital",
+  "paper_brightness": 241,
+  "fields": {
+   "doctor_name": {
+    "text": "Adi Nugroho",
+    "bbox": [
+     559,
+     113,
+     837,
+     169
+    ],
+    "raw": "dr. Adi Nugroho",
+    "label": "",
+    "line_bbox": [
+     559,
+     113,
+     837,
+     169
+    ]
+   },
+   "sip": {
+    "text": "840/4059/DPMPTSP/2025",
+    "bbox": [
+     468,
+     191,
+     944,
+     242
+    ],
+    "raw": "840/4059/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     385,
+     191,
+     944,
+     242
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-06-22",
+    "bbox": [
+     60,
+     1304,
+     452,
+     1354
+    ],
+    "raw": "Jakarta, 22 Juni 2025",
+    "label": "",
+    "line_bbox": [
+     60,
+     1304,
+     452,
+     1354
+    ]
+   },
+   "patient_name": {
+    "text": "Adi Lestari",
+    "bbox": [
+     175,
+     440,
+     368,
+     482
+    ],
+    "raw": "Adi Lestari",
+    "label": "Pt. ",
+    "line_bbox": [
+     120,
+     440,
+     368,
+     482
+    ]
+   },
+   "patient_age": {
+    "text": "18",
+    "bbox": [
+     121,
+     510,
+     209,
+     555
+    ],
+    "raw": "18 th",
+    "label": "",
+    "line_bbox": [
+     120,
+     510,
+     209,
+     555
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     207,
+     593,
+     392,
+     640
+    ],
+    "raw": "Perempuan",
+    "label": "Sex: ",
+    "line_bbox": [
+     120,
+     593,
+     392,
+     640
+    ]
+   },
+   "signature": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": false,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "signature",
+  "image_path": "data/synthetic/clean/SYN_090.png"
+ },
+ {
+  "document_id": "SYN_091",
+  "writer_id": "SYN07",
+  "source": "synthetic_digital",
+  "paper_brightness": 244,
+  "fields": {
+   "doctor_name": {
+    "text": "Putri Saputra",
+    "bbox": [
+     455,
+     119,
+     829,
+     156
+    ],
+    "raw": "dr. Putri Saputra, Sp.JP",
+    "label": "Dokter: ",
+    "line_bbox": [
+     326,
+     118,
+     829,
+     156
+    ]
+   },
+   "sip": {
+    "text": "935/2771/DPMPTSP/2025",
+    "bbox": [
+     415,
+     178,
+     821,
+     209
+    ],
+    "raw": "935/2771/DPMPTSP/2025",
+    "label": "S.I.P ",
+    "line_bbox": [
+     329,
+     178,
+     821,
+     209
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-05-27",
+    "bbox": [
+     52,
+     1301,
+     389,
+     1334
+    ],
+    "raw": "Jakarta, 27 Mei 2025",
+    "label": "",
+    "line_bbox": [
+     52,
+     1301,
+     389,
+     1334
+    ]
+   },
+   "patient_name": {
+    "text": "Joko Utami",
+    "bbox": [
+     225,
+     508,
+     405,
+     543
+    ],
+    "raw": "Joko Utami",
+    "label": "Nama: ",
+    "line_bbox": [
+     116,
+     508,
+     405,
+     543
+    ]
+   },
+   "patient_age": {
+    "text": "65",
+    "bbox": [
+     222,
+     566,
+     361,
+     598
+    ],
+    "raw": "65 tahun",
+    "label": "Umur ",
+    "line_bbox": [
+     122,
+     566,
+     361,
+     598
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     171,
+     628,
+     193,
+     655
+    ],
+    "raw": "L",
+    "label": "JK: ",
+    "line_bbox": [
+     113,
+     628,
+     193,
+     661
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     571,
+     1149,
+     772,
+     1269
+    ],
+    "raw": "",
+    "line_bbox": [
+     571,
+     1149,
+     772,
+     1269
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_091.png"
+ },
+ {
+  "document_id": "SYN_092",
+  "writer_id": "SYN08",
+  "source": "synthetic_digital",
+  "paper_brightness": 243,
+  "fields": {
+   "doctor_name": {
+    "text": "Adi Pratama",
+    "bbox": [
+     190,
+     113,
+     551,
+     154
+    ],
+    "raw": "dr. Adi Pratama, Sp.JP",
+    "label": "Dokter: ",
+    "line_bbox": [
+     58,
+     109,
+     551,
+     154
+    ]
+   },
+   "sip": {
+    "text": "692/3496/DPMPTSP/2025",
+    "bbox": [
+     129,
+     179,
+     544,
+     217
+    ],
+    "raw": "692/3496/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     59,
+     179,
+     544,
+     219
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-09-08",
+    "bbox": [
+     499,
+     360,
+     949,
+     403
+    ],
+    "raw": "Jakarta, 8 September 2025",
+    "label": "",
+    "line_bbox": [
+     499,
+     360,
+     949,
+     403
+    ]
+   },
+   "patient_name": {
+    "text": "Wulan Wijaya",
+    "bbox": [
+     176,
+     510,
+     398,
+     548
+    ],
+    "raw": "Wulan Wijaya",
+    "label": "Nama: ",
+    "line_bbox": [
+     60,
+     510,
+     398,
+     549
+    ]
+   },
+   "patient_age": {
+    "text": "10",
+    "bbox": [
+     149,
+     579,
+     190,
+     606
+    ],
+    "raw": "10",
+    "label": "Usia: ",
+    "line_bbox": [
+     60,
+     567,
+     190,
+     609
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     107,
+     636,
+     223,
+     673
+    ],
+    "raw": "Wanita",
+    "label": "JK: ",
+    "line_bbox": [
+     52,
+     636,
+     223,
+     676
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     571,
+     1178,
+     830,
+     1248
+    ],
+    "raw": "",
+    "line_bbox": [
+     571,
+     1178,
+     830,
+     1248
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_092.png"
+ },
+ {
+  "document_id": "SYN_093",
+  "writer_id": "SYN09",
+  "source": "synthetic_digital",
+  "paper_brightness": 244,
+  "fields": {
+   "doctor_name": {
+    "text": "Maya Lestari",
+    "bbox": [
+     59,
+     142,
+     329,
+     183
+    ],
+    "raw": "dr. Maya Lestari",
+    "label": "",
+    "line_bbox": [
+     59,
+     142,
+     329,
+     183
+    ]
+   },
+   "sip": {
+    "text": "529/7895/DPMPTSP/2026",
+    "bbox": [
+     133,
+     219,
+     567,
+     254
+    ],
+    "raw": "529/7895/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     59,
+     219,
+     567,
+     254
+    ]
+   },
+   "patient_name": {
+    "text": "Kirana Hakim",
+    "bbox": [
+     169,
+     526,
+     402,
+     561
+    ],
+    "raw": "Kirana Hakim",
+    "label": "Pt. ",
+    "line_bbox": [
+     118,
+     526,
+     402,
+     561
+    ]
+   },
+   "patient_age": {
+    "text": "2",
+    "bbox": [
+     214,
+     599,
+     237,
+     628
+    ],
+    "raw": "2",
+    "label": "Usia: ",
+    "line_bbox": [
+     122,
+     599,
+     237,
+     634
+    ]
+   },
+   "patient_gender": {
+    "text": "P",
+    "bbox": [
+     186,
+     674,
+     299,
+     708
+    ],
+    "raw": "Wanita",
+    "label": "JK: ",
+    "line_bbox": [
+     118,
+     672,
+     299,
+     708
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     75,
+     1144,
+     299,
+     1254
+    ],
+    "raw": "",
+    "line_bbox": [
+     75,
+     1144,
+     299,
+     1254
+    ]
+   },
+   "prescription_date": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": false,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "prescription_date",
+  "image_path": "data/synthetic/clean/SYN_093.png"
+ },
+ {
+  "document_id": "SYN_094",
+  "writer_id": "SYN10",
+  "source": "synthetic_digital",
+  "paper_brightness": 244,
+  "fields": {
+   "doctor_name": {
+    "text": "Hana Hakim",
+    "bbox": [
+     424,
+     93,
+     606,
+     130
+    ],
+    "raw": "dr. Hana Hakim",
+    "label": "Dokter: ",
+    "line_bbox": [
+     328,
+     93,
+     606,
+     130
+    ]
+   },
+   "sip": {
+    "text": "832/5222/DPMPTSP/2026",
+    "bbox": [
+     384,
+     153,
+     692,
+     189
+    ],
+    "raw": "832/5222/DPMPTSP/2026",
+    "label": "SIP. ",
+    "line_bbox": [
+     329,
+     153,
+     692,
+     189
+    ]
+   },
+   "prescription_date": {
+    "text": "2026-01-04",
+    "bbox": [
+     619,
+     356,
+     892,
+     389
+    ],
+    "raw": "Jakarta, 4 Januari 2026",
+    "label": "",
+    "line_bbox": [
+     619,
+     356,
+     892,
+     389
+    ]
+   },
+   "patient_name": {
+    "text": "Fajar Nugroho",
+    "bbox": [
+     145,
+     452,
+     313,
+     492
+    ],
+    "raw": "Fajar Nugroho",
+    "label": "Nama: ",
+    "line_bbox": [
+     59,
+     450,
+     313,
+     492
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     120,
+     573,
+     133,
+     596
+    ],
+    "raw": "L",
+    "label": "Sex: ",
+    "line_bbox": [
+     60,
+     573,
+     133,
+     599
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     556,
+     1122,
+     753,
+     1202
+    ],
+    "raw": "",
+    "line_bbox": [
+     556,
+     1122,
+     753,
+     1202
+    ]
+   },
+   "patient_age": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": false,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "patient_age",
+  "image_path": "data/synthetic/clean/SYN_094.png"
+ },
+ {
+  "document_id": "SYN_095",
+  "writer_id": "SYN11",
+  "source": "synthetic_digital",
+  "paper_brightness": 242,
+  "fields": {
+   "doctor_name": {
+    "text": "Budi Hakim",
+    "bbox": [
+     478,
+     123,
+     744,
+     161
+    ],
+    "raw": "dr. Budi Hakim",
+    "label": "Dokter: ",
+    "line_bbox": [
+     330,
+     123,
+     744,
+     162
+    ]
+   },
+   "sip": {
+    "text": "807/5094/DPMPTSP/2025",
+    "bbox": [
+     421,
+     197,
+     924,
+     236
+    ],
+    "raw": "807/5094/DPMPTSP/2025",
+    "label": "SIP: ",
+    "line_bbox": [
+     331,
+     197,
+     924,
+     236
+    ]
+   },
+   "prescription_date": {
+    "text": "2025-12-08",
+    "bbox": [
+     621,
+     368,
+     892,
+     411
+    ],
+    "raw": "Tgl. 8-12-2025",
+    "label": "",
+    "line_bbox": [
+     620,
+     368,
+     892,
+     411
+    ]
+   },
+   "patient_name": {
+    "text": "Okta Santoso",
+    "bbox": [
+     180,
+     416,
+     427,
+     454
+    ],
+    "raw": "Okta Santoso",
+    "label": "Nama: ",
+    "line_bbox": [
+     60,
+     416,
+     427,
+     456
+    ]
+   },
+   "patient_age": {
+    "text": "80",
+    "bbox": [
+     59,
+     492,
+     160,
+     531
+    ],
+    "raw": "80 th",
+    "label": "",
+    "line_bbox": [
+     59,
+     492,
+     160,
+     531
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     151,
+     561,
+     171,
+     593
+    ],
+    "raw": "L",
+    "label": "Sex: ",
+    "line_bbox": [
+     60,
+     561,
+     171,
+     599
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     556,
+     1089,
+     817,
+     1192
+    ],
+    "raw": "",
+    "line_bbox": [
+     556,
+     1089,
+     817,
+     1192
+    ]
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": true,
+   "patient_gender": true
+  },
+  "complete": true,
+  "missing_field": null,
+  "image_path": "data/synthetic/clean/SYN_095.png"
+ },
+ {
+  "document_id": "SYN_096",
+  "writer_id": "SYN12",
+  "source": "synthetic_digital",
+  "paper_brightness": 246,
+  "fields": {
+   "doctor_name": {
+    "text": "Putri Lestari",
+    "bbox": [
+     474,
+     112,
+     768,
+     146
+    ],
+    "raw": "dr. Putri Lestari",
+    "label": "Dokter: ",
+    "line_bbox": [
+     326,
+     112,
+     768,
+     146
+    ]
+   },
+   "sip": {
+    "text": "766/3586/DPMPTSP/2025",
+    "bbox": [
+     414,
+     181,
+     886,
+     220
+    ],
+    "raw": "766/3586/DPMPTSP/2025",
+    "label": "SIP. ",
+    "line_bbox": [
+     328,
+     181,
+     886,
+     220
+    ]
+   },
+   "patient_name": {
+    "text": "Okta Kusuma",
+    "bbox": [
+     118,
+     485,
+     364,
+     522
+    ],
+    "raw": "Okta Kusuma",
+    "label": "Pt. ",
+    "line_bbox": [
+     57,
+     485,
+     364,
+     523
+    ]
+   },
+   "patient_age": {
+    "text": "55",
+    "bbox": [
+     59,
+     557,
+     153,
+     593
+    ],
+    "raw": "55 th",
+    "label": "",
+    "line_bbox": [
+     59,
+     557,
+     153,
+     593
+    ]
+   },
+   "patient_gender": {
+    "text": "L",
+    "bbox": [
+     118,
+     628,
+     195,
+     665
+    ],
+    "raw": "Pria",
+    "label": "JK: ",
+    "line_bbox": [
+     52,
+     627,
+     195,
+     668
+    ]
+   },
+   "signature": {
+    "text": "present",
+    "bbox": [
+     88,
+     1211,
+     386,
+     1292
+    ],
+    "raw": "",
+    "line_bbox": [
+     88,
+     1211,
+     386,
+     1292
+    ]
+   },
+   "prescription_date": {
+    "text": "",
+    "bbox": null,
+    "raw": "",
+    "line_bbox": null
+   }
+  },
+  "field_present": {
+   "doctor_name": true,
+   "sip": true,
+   "signature": true,
+   "patient_name": true,
+   "patient_age": true,
+   "prescription_date": false,
+   "patient_gender": true
+  },
+  "complete": false,
+  "missing_field": "prescription_date",
+  "image_path": "data/synthetic/clean/SYN_096.png"
+ }
+]

@@ -1,0 +1,131 @@
+image_id,condition,field,status,gt,pred,conf
+SYN_011_normal,normal,patient_name,not_detected,kirana pratama,,0.0
+SYN_011_skew,skew,patient_name,not_detected,kirana pratama,,0.0
+SYN_011_low_illumination,low_illumination,doctor_name,detected,adi utami,adj utami,0.825
+SYN_011_low_illumination,low_illumination,patient_name,not_detected,kirana pratama,,0.0
+SYN_011_blur,blur,doctor_name,detected,adi utami,adj utami,0.89
+SYN_011_blur,blur,patient_gender,uncertain,P,P,0.03
+SYN_011_noise,noise,doctor_name,detected,adi utami,adj utami,0.892
+SYN_011_noise,noise,patient_name,not_detected,kirana pratama,,0.0
+SYN_011_low_contrast,low_contrast,doctor_name,detected,adi utami,adj utami,0.77
+SYN_011_low_contrast,low_contrast,patient_name,not_detected,kirana pratama,,0.0
+SYN_011_uneven_lighting,uneven_lighting,doctor_name,detected,adi utami,adj utami,0.855
+SYN_011_uneven_lighting,uneven_lighting,patient_name,not_detected,kirana pratama,,0.0
+SYN_011_combined,combined,doctor_name,detected,adi utami,adj utami,0.868
+SYN_011_combined,combined,patient_name,not_detected,kirana pratama,,0.0
+SYN_011_combined,combined,patient_gender,uncertain,P,P,0.0
+SYN_012_normal,normal,patient_gender,not_detected,L,,0.0
+SYN_012_combined,combined,patient_name,detected,maya lestari,maya lestart,0.927
+SYN_023_normal,normal,patient_name,detected,lestari saputra,lestarj saputra,0.893
+SYN_023_skew,skew,doctor_name,detected,dewi kusuma,dewi kusurssst,0.615
+SYN_023_skew,skew,patient_name,detected,lestari saputra,lestarj saputra,0.87
+SYN_023_skew,skew,prescription_date,not_detected,2025-08-17,,0.0
+SYN_023_low_illumination,low_illumination,patient_name,detected,lestari saputra,lestarj saputra,0.89
+SYN_023_blur,blur,patient_name,detected,lestari saputra,lestarj saputra,0.89
+SYN_023_noise,noise,patient_name,detected,lestari saputra,lestarj saputra,0.9
+SYN_023_low_contrast,low_contrast,patient_name,detected,lestari saputra,lestarj saputra,0.907
+SYN_023_uneven_lighting,uneven_lighting,patient_name,detected,lestari saputra,lestarj saputra,0.9
+SYN_023_combined,combined,doctor_name,detected,dewi kusuma,dew kusuma,0.833
+SYN_023_combined,combined,patient_name,detected,lestari saputra,lestarj saputra,0.907
+SYN_024_normal,normal,patient_name,detected,citra pratama,citra pratqma,0.803
+SYN_024_skew,skew,patient_name,detected,citra pratama,citra pratqma,0.79
+SYN_024_low_illumination,low_illumination,patient_name,detected,citra pratama,citra pratqma,0.84
+SYN_024_blur,blur,patient_name,detected,citra pratama,citra pratqma,0.817
+SYN_024_noise,noise,patient_name,detected,citra pratama,citra pratqma,0.77
+SYN_024_low_contrast,low_contrast,patient_name,detected,citra pratama,citra pratqma,0.743
+SYN_024_uneven_lighting,uneven_lighting,patient_name,detected,citra pratama,citra pratqmma,0.733
+SYN_024_combined,combined,patient_name,detected,citra pratama,citra pratqma,0.54
+SYN_035_skew,skew,patient_gender,uncertain,P,P,0.16
+SYN_035_blur,blur,patient_age,not_detected,2,,0.0
+SYN_035_blur,blur,patient_gender,not_detected,P,,0.0
+SYN_035_low_contrast,low_contrast,patient_gender,uncertain,P,P,0.14
+SYN_035_combined,combined,doctor_name,detected,budi saputra,budi saput,0.752
+SYN_035_combined,combined,sip,not_detected,603/2666/DPMPTSP/2025,,0.0
+SYN_035_combined,combined,patient_gender,uncertain,P,P,0.3
+SYN_036_combined,combined,doctor_name,not_detected,zahra lestari,,0.0
+SYN_036_combined,combined,prescription_date,not_detected,2026-04-02,,0.0
+SYN_047_normal,normal,sip,uncertain,967/4783/DPMPTSP/2026,967/4783/DPMPTSP/2026,0.345
+SYN_047_skew,skew,sip,uncertain,967/4783/DPMPTSP/2026,,0.455
+SYN_047_blur,blur,sip,uncertain,967/4783/DPMPTSP/2026,,0.73
+SYN_047_combined,combined,sip,uncertain,967/4783/DPMPTSP/2026,,0.55
+SYN_048_skew,skew,doctor_name,detected,yuda utami,yuda utar,0.745
+SYN_048_skew,skew,prescription_date,not_detected,2026-12-06,,0.0
+SYN_048_blur,blur,doctor_name,not_detected,yuda utami,,0.0
+SYN_048_low_contrast,low_contrast,doctor_name,not_detected,yuda utami,,0.0
+SYN_059_normal,normal,doctor_name,detected,maya permata,naya permata,0.92
+SYN_059_skew,skew,doctor_name,detected,maya permata,naya permata,0.927
+SYN_059_low_illumination,low_illumination,doctor_name,detected,maya permata,naya permata,0.932
+SYN_059_noise,noise,doctor_name,detected,maya permata,naya permata,0.907
+SYN_059_low_contrast,low_contrast,doctor_name,detected,maya permata,naya permata,0.93
+SYN_059_uneven_lighting,uneven_lighting,doctor_name,detected,maya permata,naya permata,0.92
+SYN_059_combined,combined,doctor_name,detected,maya permata,naya permata,0.927
+SYN_060_normal,normal,patient_gender,not_detected,L,,0.0
+SYN_060_skew,skew,doctor_name,detected,kirana lestari,kirang lestari,0.858
+SYN_060_skew,skew,patient_gender,not_detected,L,,0.0
+SYN_060_low_illumination,low_illumination,doctor_name,detected,kirana lestari,kirang lestari,0.91
+SYN_060_low_illumination,low_illumination,patient_gender,not_detected,L,,0.0
+SYN_060_blur,blur,doctor_name,detected,kirana lestari,kirang lestart,0.805
+SYN_060_blur,blur,patient_age,not_detected,66,,0.0
+SYN_060_blur,blur,patient_gender,not_detected,L,,0.0
+SYN_060_noise,noise,patient_gender,not_detected,L,,0.0
+SYN_060_low_contrast,low_contrast,signature,uncertain,present,,0.697
+SYN_060_low_contrast,low_contrast,patient_gender,not_detected,L,,0.0
+SYN_060_uneven_lighting,uneven_lighting,doctor_name,detected,kirana lestari,kirang lestari,0.83
+SYN_060_uneven_lighting,uneven_lighting,patient_gender,not_detected,L,,0.0
+SYN_060_combined,combined,doctor_name,detected,kirana lestari,kirang lestari,0.823
+SYN_060_combined,combined,patient_gender,not_detected,L,,0.0
+SYN_071_normal,normal,doctor_name,not_detected,yuda permata,,0.0
+SYN_071_normal,normal,patient_name,not_detected,wulan rahman,,0.0
+SYN_071_normal,normal,patient_gender,not_detected,L,,0.0
+SYN_071_skew,skew,doctor_name,not_detected,yuda permata,,0.0
+SYN_071_skew,skew,patient_name,not_detected,wulan rahman,,0.0
+SYN_071_low_illumination,low_illumination,doctor_name,not_detected,yuda permata,,0.0
+SYN_071_low_illumination,low_illumination,prescription_date,uncertain,2025-06-17,2029-06-17,0.11
+SYN_071_blur,blur,doctor_name,not_detected,yuda permata,,0.0
+SYN_071_noise,noise,patient_name,not_detected,wulan rahman,,0.0
+SYN_071_noise,noise,patient_gender,not_detected,L,,0.0
+SYN_071_low_contrast,low_contrast,doctor_name,not_detected,yuda permata,,0.0
+SYN_071_low_contrast,low_contrast,patient_name,not_detected,wulan rahman,,0.0
+SYN_071_low_contrast,low_contrast,prescription_date,uncertain,2025-06-17,2029-06-07,0.0
+SYN_071_low_contrast,low_contrast,patient_gender,uncertain,L,L,0.01
+SYN_071_uneven_lighting,uneven_lighting,doctor_name,not_detected,yuda permata,,0.0
+SYN_071_uneven_lighting,uneven_lighting,patient_name,not_detected,wulan rahman,,0.0
+SYN_071_uneven_lighting,uneven_lighting,patient_gender,not_detected,L,,0.0
+SYN_071_combined,combined,patient_gender,uncertain,L,L,0.18
+SYN_072_normal,normal,patient_gender,not_detected,P,,0.0
+SYN_072_skew,skew,patient_gender,not_detected,P,,0.0
+SYN_072_low_illumination,low_illumination,patient_gender,not_detected,P,,0.0
+SYN_072_blur,blur,patient_name,detected,dewi permata,dewi permate,0.677
+SYN_072_noise,noise,patient_gender,not_detected,P,,0.0
+SYN_072_low_contrast,low_contrast,patient_gender,not_detected,P,,0.0
+SYN_072_uneven_lighting,uneven_lighting,patient_gender,not_detected,P,,0.0
+SYN_072_combined,combined,patient_name,detected,dewi permata,a dewi permaza,0.7
+SYN_083_normal,normal,patient_name,detected,yuda pratama,yuda pratamq,0.67
+SYN_083_skew,skew,patient_name,detected,yuda pratama,yuda pratamg,0.8
+SYN_083_skew,skew,patient_gender,uncertain,P,P,0.15
+SYN_083_low_illumination,low_illumination,patient_name,detected,yuda pratama,yuda pratamq,0.783
+SYN_083_blur,blur,doctor_name,detected,rangga nugroho,ragga nugroho,0.79
+SYN_083_blur,blur,patient_name,detected,yuda pratama,yuda pratamg,0.853
+SYN_083_noise,noise,patient_name,detected,yuda pratama,yuda pratamq,0.793
+SYN_083_combined,combined,sip,uncertain,472/9178/DPMPTSP/2026,472/9178/DPMPTSP/2026,0.3
+SYN_083_combined,combined,patient_name,detected,yuda pratama,yuda pratamq,0.773
+SYN_084_normal,normal,doctor_name,not_detected,rangga saputra,,0.0
+SYN_084_normal,normal,patient_name,detected,yuda lestari,yuda lestart,0.773
+SYN_084_normal,normal,patient_age,not_detected,78,,0.0
+SYN_084_skew,skew,doctor_name,not_detected,rangga saputra,,0.0
+SYN_084_skew,skew,prescription_date,uncertain,2026-05-14,2026-05-05,0.0
+SYN_084_low_illumination,low_illumination,doctor_name,not_detected,rangga saputra,,0.0
+SYN_084_blur,blur,doctor_name,not_detected,rangga saputra,,0.0
+SYN_084_noise,noise,doctor_name,not_detected,rangga saputra,,0.0
+SYN_084_noise,noise,patient_name,detected,yuda lestari,yuda lestayt,0.703
+SYN_084_low_contrast,low_contrast,doctor_name,not_detected,rangga saputra,,0.0
+SYN_084_low_contrast,low_contrast,patient_name,detected,yuda lestari,yuda lestart,0.783
+SYN_084_uneven_lighting,uneven_lighting,doctor_name,not_detected,rangga saputra,,0.0
+SYN_084_uneven_lighting,uneven_lighting,patient_name,detected,yuda lestari,yuda lestart,0.733
+SYN_084_combined,combined,patient_name,detected,yuda lestari,yuda lestayt,0.68
+SYN_095_blur,blur,patient_gender,not_detected,L,,0.0
+SYN_096_normal,normal,patient_gender,not_detected,L,,0.0
+SYN_096_low_contrast,low_contrast,patient_age,not_detected,55,,0.0
+SYN_096_uneven_lighting,uneven_lighting,patient_gender,not_detected,L,,0.0
+SYN_096_combined,combined,signature,not_detected,present,,0.493
+SYN_096_combined,combined,patient_age,not_detected,55,,0.0

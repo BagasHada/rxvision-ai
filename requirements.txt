@@ -1,0 +1,12 @@
+streamlit>=1.30
+opencv-python-headless>=4.8
+numpy
+pandas
+scikit-learn
+matplotlib
+rapidfuzz
+pytesseract        # + biner tesseract-ocr terpasang di sistem (apt install tesseract-ocr)
+nbformat
+# Opsional (HTR TrOCR, disarankan di Colab GPU):
+# torch
+# transformers
