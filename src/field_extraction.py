@@ -41,6 +41,7 @@ def _label_kind(text):
     n = _norm(text)
     # Exact/near-exact anchors; deliberately do not treat generic "nama" as a field label.
     if re.search(r"\bnama\s+pasien\b|\bpasien\b", n): return "patient_name"
+    if re.fullmatch(r"pro", n): return "patient_name"
     if re.search(r"\bnama\s+dokter\b|\bdari\s+dokter\b", n): return "doctor_name"
     if re.search(r"\bsip\s*a\b", n): return "sipa"
     if re.search(r"\bsip\b", n): return "sip"
@@ -191,12 +192,41 @@ def extract_fields(lines, conf_ok=CONF_OK, sig=None):
     # Patient name: require explicit 'Nama Pasien' or 'Pasien' anchor and separate adjacent value.
     patient_anchor=anchors.get("patient_name")
     if patient_anchor is not None:
-        i=patient_anchor; t=lines[i].get("text",""); tail=re.split(r"nama\s+pasien|pasien",t,flags=re.I,maxsplit=1)[-1].strip(" :.-")
+        i=patient_anchor; t=lines[i].get("text",""); tail=re.split(r"nama\s+pasien|pasien|^\s*pro\s*",t,flags=re.I,maxsplit=1)[-1].strip(" :.-")
         candidate=tail if len(tail)>=3 else ""
         source=i
         if not candidate:
-            got=_near_value(lines,i,"patient_name",max_dy=60)
-            if got: source,candidate,_=got
+            # Formulir resep: label "Pro" diikuti nilai tulisan tangan
+            # di sebelah kanan. Kandidat dibatasi secara spasial.
+            if re.fullmatch(r"pro", _norm(t)):
+                ax = _bbox(lines[i])
+                candidates = []
+                if ax:
+                    ax0, ay0, ax1, ay1 = ax
+                    acy = (ay0 + ay1) / 2
+                    for j, L in enumerate(lines):
+                        if j == i:
+                            continue
+                        b = _bbox(L)
+                        txt = (L.get("text") or "").strip()
+                        if not b or len(txt) < 2:
+                            continue
+                        x0, y0, x1, y1 = b
+                        cy = (y0 + y1) / 2
+                        dx = x0 - ax1
+                        dy = abs(cy - acy)
+                        if 0 < dx <= 350 and dy <= 60:
+                            if _label_kind(txt) is None:
+                                score = 1 / (1 + dy / 60 + dx / 350)
+                                candidates.append((score, j, txt))
+                if candidates:
+                    candidates.sort(reverse=True)
+                    if len(candidates) == 1 or candidates[1][0] <= candidates[0][0] * 0.92:
+                        _, source, candidate = candidates[0]
+            else:
+                got = _near_value(lines, i, "patient_name", max_dy=60)
+                if got:
+                    source, candidate, _ = got
         candidate=re.sub(r"[^A-Za-z .'-]","",candidate).strip(" .'-")
         # Reject role labels and common non-name tokens. No generic 'Nama' or 'Dokter' fallback.
         if len(candidate.split())>=2 and not re.search(r"\b(dokter|apotek|farmasi|pasien|nama|umur|usia)\b",candidate,re.I):
